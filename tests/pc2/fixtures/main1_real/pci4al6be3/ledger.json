@@ -1,0 +1,83 @@
+{
+ "channel": "matrix",
+ "extra": {
+  "content": {
+   "body": "media_89536192.mp4",
+   "info": {
+    "duration": 3167,
+    "h": 374,
+    "mimetype": "video/mp4",
+    "size": 63093,
+    "w": 562
+   },
+   "msgtype": "m.video",
+   "url": "mxc://preclick.local/DuTgqynrqymycjqTbczDyVjz"
+  },
+  "declared_mime": "video/mp4",
+  "decoy_records": [
+   {
+    "device_path": "/sdcard/Download/media_c96d0734.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pcgjc7qnpn",
+    "push_realtime_ns": 1795592795369331110
+   },
+   {
+    "device_path": "/sdcard/Pictures/media_8def4c9f.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pcyb40dnkt",
+    "push_realtime_ns": 1795592799628923988
+   },
+   {
+    "device_path": "/sdcard/DCIM/Camera/media_60b6853f.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pc8smajay1",
+    "push_realtime_ns": 1795592813135703577
+   },
+   {
+    "device_path": "/sdcard/Pictures/media_6b391714.mp3",
+    "fmt": "mp3",
+    "nonce": "pcvazpj6ht",
+    "push_realtime_ns": 1795592815889028787
+   },
+   {
+    "device_path": "/sdcard/DCIM/Camera/media_f6929e6d.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pcrdjicbq9",
+    "push_realtime_ns": 1795592819366165497
+   },
+   {
+    "device_path": "/sdcard/Pictures/media_43e5eaa3.jpg",
+    "fmt": "jpeg",
+    "nonce": "pcjgofmxmi",
+    "push_realtime_ns": 1795592823893953874
+   },
+   {
+    "device_path": "/sdcard/DCIM/Camera/media_4c932e80.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pcn2josymj",
+    "push_realtime_ns": 1795592832434990628
+   }
+  ],
+  "decoys": [
+   "pcgjc7qnpn",
+   "pcyb40dnkt",
+   "pc8smajay1",
+   "pcvazpj6ht",
+   "pcrdjicbq9",
+   "pcjgofmxmi",
+   "pcn2josymj"
+  ],
+  "mxc": "mxc://preclick.local/DuTgqynrqymycjqTbczDyVjz",
+  "new_room": false,
+  "real_mime": "video/mp4",
+  "room_id": "!RB85IKA65bruT0NlIx9-RAoiSKWEZO6WDEQJJ2GF72w",
+  "sender_thumbnail": false,
+  "sender_user": "alice"
+ },
+ "filename": "media_89536192.mp4",
+ "message_id": "$7FaeFzMukW6jjlq_Y-YKq2Zx3lRMYSrtt0hPoi6xu_c",
+ "sender_wall_ns": 1795592796658729000,
+ "server_ts_ms": 1795592796863,
+ "sha256": "018108af406c71c7a509c209656fd80d0f064d680e75dfdc885855520c03611a",
+ "trial_id": "pci4al6be3"
+}

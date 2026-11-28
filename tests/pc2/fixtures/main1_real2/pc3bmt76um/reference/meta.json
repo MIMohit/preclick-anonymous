@@ -1,0 +1,37 @@
+{
+ "stage_definitions": "ref-stages-v2",
+ "reference_unavailable": [
+  "NOTIFIED"
+ ],
+ "perfetto": {
+  "started": true,
+  "out": "20503",
+  "trace_bytes": 2123528,
+  "n_slices_total": 22501,
+  "n_slices_media": 1117
+ },
+ "parse": {
+  "n_lines": 553,
+  "raw_zip": true,
+  "raw_mismatch": 0
+ },
+ "buffer_overrun": false,
+ "post_hoc": {
+  "candidates": 29,
+  "pulled": 16,
+  "decoder": "pc2.corpus.decode",
+  "resolved_paths": 7,
+  "rejected_kind": 33,
+  "decode_then_write": {
+   "verified": 0,
+   "dropped": 0,
+   "unverified": 0
+  }
+ },
+ "perfetto_scan_slices": 18,
+ "kprobe_openat_registered": true,
+ "kprobe_renameat_registered": true,
+ "fingerprint": "google/sdk_gphone64_arm64/emu64a:15/AE3A.240806.043/12960925:userdebug/dev-keys",
+ "t_start_boot_ns": 1607150000000,
+ "t_stop_boot_ns": 1630390000000
+}

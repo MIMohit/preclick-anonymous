@@ -1,0 +1,36 @@
+{
+ "t_start_realtime_ns": 1795593774849152807,
+ "t_stop_realtime_ns": 1795593822554271642,
+ "input_events_total": 4,
+ "clean": false,
+ "interaction": {
+  "detail": {
+   "steps": [
+    {
+     "action": "launch",
+     "focus_after": "im.vector.app/im.vector.app.features.home.HomeActivity",
+     "focus_before": "com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity",
+     "t_realtime_ns": 1795593796942989671
+    },
+    {
+     "action": "tap_room",
+     "focus_after": "im.vector.app/im.vector.app.features.home.room.detail.RoomDetailActivity",
+     "t_realtime_ns": 1795593804152357591
+    },
+    {
+     "action": "tap_media",
+     "focus_after": "im.vector.app/im.vector.app.features.media.VectorAttachmentViewerActivity",
+     "focus_before": "im.vector.app/im.vector.app.features.home.room.detail.RoomDetailActivity",
+     "focus_changed": true,
+     "t_realtime_ns": 1795593809392038927
+    }
+   ],
+   "t_media_tap_realtime_ns": 1795593809392038927
+  },
+  "method": "launch_open_room_tap_media",
+  "t_int_boot_ns": 1496515198464,
+  "t_int_realtime_ns": 1795593796942989671,
+  "witnessed": true
+ },
+ "_trimmed": "real witness.json reduced to summary/interaction keys for the fixture"
+}

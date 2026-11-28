@@ -1,0 +1,16 @@
+{
+ "channel": "drop",
+ "extra": {
+  "decoy_records": [],
+  "decoys": [],
+  "device_path": "/sdcard/Download/media_3f299f34.mp3",
+  "push_done_realtime_ns": 1795585456843372057,
+  "scan": false
+ },
+ "filename": "media_3f299f34.mp3",
+ "message_id": null,
+ "sender_wall_ns": 1795585457181568000,
+ "server_ts_ms": null,
+ "sha256": "8871411aa0215ecd11a2a1afadc042878afff27b6b8c64c0989914ceaf388c73",
+ "trial_id": "pc124tyxdc"
+}

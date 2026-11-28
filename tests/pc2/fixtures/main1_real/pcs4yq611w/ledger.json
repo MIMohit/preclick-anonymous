@@ -1,0 +1,61 @@
+{
+ "channel": "matrix",
+ "extra": {
+  "content": {
+   "body": "media_fa20927e.gif",
+   "info": {
+    "h": 237,
+    "mimetype": "image/gif",
+    "size": 38579,
+    "w": 355
+   },
+   "msgtype": "m.image",
+   "url": "mxc://preclick.local/EpFlEaeYGRNVPpEbzNdUipeV"
+  },
+  "declared_mime": "image/gif",
+  "decoy_records": [
+   {
+    "device_path": "/sdcard/Download/media_1178302f.jpg",
+    "fmt": "jpeg",
+    "nonce": "pcbmienjzv",
+    "push_realtime_ns": 1795593792229905502
+   },
+   {
+    "device_path": "/sdcard/Pictures/media_729cebea.mp3",
+    "fmt": "mp3",
+    "nonce": "pcc5xjwr1w",
+    "push_realtime_ns": 1795593820087412266
+   },
+   {
+    "device_path": "/sdcard/DCIM/Camera/media_3e2962b8.png",
+    "fmt": "png",
+    "nonce": "pcnjyfow0k",
+    "push_realtime_ns": 1795593820744079349
+   },
+   {
+    "device_path": "/sdcard/DCIM/Camera/media_ee3f877a.mp3",
+    "fmt": "mp3",
+    "nonce": "pc57056lja",
+    "push_realtime_ns": 1795593824503366726
+   }
+  ],
+  "decoys": [
+   "pcbmienjzv",
+   "pcc5xjwr1w",
+   "pcnjyfow0k",
+   "pc57056lja"
+  ],
+  "mxc": "mxc://preclick.local/EpFlEaeYGRNVPpEbzNdUipeV",
+  "new_room": false,
+  "real_mime": "image/gif",
+  "room_id": "!RB85IKA65bruT0NlIx9-RAoiSKWEZO6WDEQJJ2GF72w",
+  "sender_thumbnail": false,
+  "sender_user": "alice"
+ },
+ "filename": "media_fa20927e.gif",
+ "message_id": "$GXB0eCvA7GuQ138j4FCBAJQ8hYVfBWU-X21H4e-UutQ",
+ "sender_wall_ns": 1795593776708717000,
+ "server_ts_ms": 1795593776913,
+ "sha256": "5fa6772612cc5a1a2513d1d34d717d7fe77dcd7c1c5b212c51a7ab4f08273712",
+ "trial_id": "pcs4yq611w"
+}

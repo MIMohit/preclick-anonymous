@@ -1,0 +1,12 @@
+process,domain,uid,seccomp,isolated,stages,n parse,channels,blast_radius
+com.android.systemui,platform_app,app,filter,no,"PARSED,DECODER_INIT,DECODED",50,"matrix,xmpp","platform-signed SystemUI (platform_app): privileged platform permissions, all apps' notification contents, status bar / lock-screen UI"
+eu.siacs.conversations,untrusted_app,app,filter,no,"DELIVERED,PARSED,DECODER_INIT,DECODED,THUMBNAIL",50,xmpp,"receiving app's sandbox: its private data incl. message DB, attachments and account keys; network; the app's runtime permissions"
+com.google.android.providers.media.module,mediaprovider_app,app,filter,no,"INDEXED,METADATA,PARSED,DECODER_INIT,DECODED",30,drop_scan,MediaProvider (mediaprovider_app): all shared-storage media and the MediaStore DB
+media.extractor,mediaextractor,system,filter,no,"METADATA,PARSED,DECODER_INIT,DECODED,THUMBNAIL",29,"xmpp,email,drop_scan","media.extractor sandbox (mediaextractor, seccomp filter): only file descriptors handed in; no network, no storage access of its own"
+mediaserver,mediaserver,system,disabled,no,"METADATA,PARSED,DECODER_INIT,DECODED,THUMBNAIL",29,"xmpp,email,drop_scan","mediaserver (media framework service, system uid): media binder services, fds handed in"
+com.google.android.apps.photos,untrusted_app,app,filter,no,"PARSED,DECODER_INIT,DECODED",18,drop_scan,that app's sandbox (untrusted_app): its private data and permissions
+media.swcodec,mediaswcodec,system,filter,no,"DECODER_INIT,DECODED",12,"xmpp,email","software-codec sandbox (mediaswcodec, seccomp filter): codec buffers only"
+com.google.android.apps.photos:mediametadataservice,untrusted_app,app,filter,no,PARSED,3,drop_scan,that app's sandbox (untrusted_app): its private data and permissions
+com.b44t.messenger,untrusted_app,app,filter,no,"DELIVERED,PARSED,DECODED",2,email,"receiving app's sandbox: its private data incl. message DB, attachments and account keys; network; the app's runtime permissions"
+adbd,su,system,disabled,no,DELIVERED,0,"drop,drop_scan","test harness (adb push), not an attack path"
+im.vector.app,untrusted_app,app,filter,no,DELIVERED,0,matrix,"receiving app's sandbox: its private data incl. message DB, attachments and account keys; network; the app's runtime permissions"

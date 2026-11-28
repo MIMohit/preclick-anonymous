@@ -1,0 +1,19 @@
+{
+ "app_state": "background",
+ "as_document": false,
+ "auto_download": true,
+ "channel": "xmpp",
+ "condition": "pre",
+ "declared_mime": null,
+ "device": "emulator-5558",
+ "fmt": "webp_anim",
+ "negative": false,
+ "noise": "low",
+ "notif_preview": true,
+ "rep": 0,
+ "run_id": "main1",
+ "seed": 408067976,
+ "sender": "stranger",
+ "trial_id": "pc740luiv1",
+ "window_s": 20.0
+}

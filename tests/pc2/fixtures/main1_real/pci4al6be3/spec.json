@@ -1,0 +1,19 @@
+{
+ "app_state": "background",
+ "as_document": false,
+ "auto_download": true,
+ "channel": "matrix",
+ "condition": "pre",
+ "declared_mime": null,
+ "device": "emulator-5554",
+ "fmt": "mp4_h264",
+ "negative": false,
+ "noise": "high",
+ "notif_preview": true,
+ "rep": 1,
+ "run_id": "main1",
+ "seed": 892073403,
+ "sender": "contact",
+ "trial_id": "pci4al6be3",
+ "window_s": 20.0
+}

@@ -1,0 +1,62 @@
+channel,artifact,profile,subset,n,lost,censored,median_s,S_end,t_end_h,reappeared
+email,app_db_row,fullfs,all,8,0,8,not reached,1.00,24.1,0
+email,app_db_row,fullfs,retracted=True,4,0,4,not reached,1.00,24.1,0
+email,app_db_row,fullfs,retracted=False,4,0,4,not reached,1.00,24.1,0
+email,app_private_copy,fullfs,all,8,0,8,not reached,1.00,24.1,0
+email,app_private_copy,fullfs,retracted=True,4,0,4,not reached,1.00,24.1,0
+email,app_private_copy,fullfs,retracted=False,4,0,4,not reached,1.00,24.1,0
+email,logcat_line,fullfs,all,8,8,0,3988,0.00,1.1,0
+email,logcat_line,fullfs,retracted=True,4,4,0,3861,0.00,1.1,0
+email,logcat_line,fullfs,retracted=False,4,4,0,3988,0.00,1.1,0
+email,logcat_line,stock,all,8,8,0,3988,0.00,1.1,0
+email,logcat_line,stock,retracted=True,4,4,0,3861,0.00,1.1,0
+email,logcat_line,stock,retracted=False,4,4,0,3988,0.00,1.1,0
+email,notification_record,fullfs,all,2,2,0,3760,0.00,1.1,0
+email,notification_record,fullfs,retracted=True,2,2,0,3760,0.00,1.1,0
+email,notification_record,stock,all,2,2,0,3760,0.00,1.1,0
+email,notification_record,stock,retracted=True,2,2,0,3760,0.00,1.1,0
+email,usagestats,fullfs,all,8,8,0,86605,0.00,24.1,0
+email,usagestats,fullfs,retracted=True,4,4,0,86478,0.00,24.1,0
+email,usagestats,fullfs,retracted=False,4,4,0,86605,0.00,24.1,0
+email,usagestats,stock,all,8,8,0,86605,0.00,24.1,0
+email,usagestats,stock,retracted=True,4,4,0,86478,0.00,24.1,0
+email,usagestats,stock,retracted=False,4,4,0,86605,0.00,24.1,0
+matrix,app_log_line,fullfs,all,8,8,0,3905,0.00,1.1,0
+matrix,app_log_line,fullfs,retracted=True,4,4,0,3749,0.00,1.1,0
+matrix,app_log_line,fullfs,retracted=False,4,4,0,3905,0.00,1.1,0
+matrix,app_private_copy,fullfs,all,4,4,0,3749,0.00,1.1,0
+matrix,app_private_copy,fullfs,retracted=True,2,2,0,3689,0.00,1.0,0
+matrix,app_private_copy,fullfs,retracted=False,2,2,0,3954,0.00,1.1,0
+matrix,notification_record,fullfs,all,4,4,0,751,0.00,1.1,0
+matrix,notification_record,fullfs,retracted=True,2,2,0,690,0.00,0.2,0
+matrix,notification_record,fullfs,retracted=False,2,2,0,3935,0.00,1.1,0
+matrix,notification_record,stock,all,4,4,0,751,0.00,1.1,0
+matrix,notification_record,stock,retracted=True,2,2,0,690,0.00,0.2,0
+matrix,notification_record,stock,retracted=False,2,2,0,3935,0.00,1.1,0
+matrix,usagestats,fullfs,all,7,7,0,86648,0.00,24.1,0
+matrix,usagestats,fullfs,retracted=True,3,3,0,86541,0.00,24.1,0
+matrix,usagestats,fullfs,retracted=False,4,4,0,86648,0.00,24.1,0
+matrix,usagestats,stock,all,7,7,0,86648,0.00,24.1,0
+matrix,usagestats,stock,retracted=True,3,3,0,86541,0.00,24.1,0
+matrix,usagestats,stock,retracted=False,4,4,0,86648,0.00,24.1,0
+xmpp,app_db_row,fullfs,all,8,0,8,not reached,1.00,24.1,0
+xmpp,app_db_row,fullfs,retracted=True,4,0,4,not reached,1.00,24.1,0
+xmpp,app_db_row,fullfs,retracted=False,4,0,4,not reached,1.00,24.1,0
+xmpp,app_private_copy,fullfs,all,8,0,8,not reached,1.00,24.1,0
+xmpp,app_private_copy,fullfs,retracted=True,4,0,4,not reached,1.00,24.1,0
+xmpp,app_private_copy,fullfs,retracted=False,4,0,4,not reached,1.00,24.1,0
+xmpp,usagestats,fullfs,all,8,8,0,86602,0.00,24.1,0
+xmpp,usagestats,fullfs,retracted=True,4,4,0,86517,0.00,24.1,0
+xmpp,usagestats,fullfs,retracted=False,4,4,0,86558,0.00,24.1,0
+xmpp,usagestats,stock,all,8,8,0,86602,0.00,24.1,0
+xmpp,usagestats,stock,retracted=True,4,4,0,86517,0.00,24.1,0
+xmpp,usagestats,stock,retracted=False,4,4,0,86558,0.00,24.1,0
+xmpp (autooff),app_db_row,fullfs,all,8,0,8,not reached,1.00,24.1,0
+xmpp (autooff),app_db_row,fullfs,retracted=True,4,0,4,not reached,1.00,24.1,0
+xmpp (autooff),app_db_row,fullfs,retracted=False,4,0,4,not reached,1.00,24.1,0
+xmpp (autooff),usagestats,fullfs,all,7,7,0,86596,0.00,24.1,0
+xmpp (autooff),usagestats,fullfs,retracted=True,3,3,0,86513,0.00,24.1,0
+xmpp (autooff),usagestats,fullfs,retracted=False,4,4,0,86596,0.00,24.1,0
+xmpp (autooff),usagestats,stock,all,7,7,0,86596,0.00,24.1,0
+xmpp (autooff),usagestats,stock,retracted=True,3,3,0,86513,0.00,24.1,0
+xmpp (autooff),usagestats,stock,retracted=False,4,4,0,86596,0.00,24.1,0

@@ -1,0 +1,8 @@
+REAL-PILOT-DERIVED REGRESSION FIXTURE (not synthetic, not a result set).
+
+Source: runs/pilot1 (emulator-5554, drop baseline, 2026-11-25), trials pcym9ye4wq (jpeg+scan,
+decoy pcdr7sm6az mp4) and pc124tyxdc (mp3, no scan). Minimal copy for regression tests of
+pc2.correlate: spec, anchors, ledger, observations.jsonl and the pulled media files are
+verbatim; witness.json is reduced to summary keys; reference/ref_events.jsonl keeps only
+item-bound, stage-bearing RefEvents from the ORIGINAL (pre-reparse) reference.
+Do not aggregate these into reported results; use runs/pilot1 itself.

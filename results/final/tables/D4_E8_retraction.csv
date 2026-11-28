@@ -1,0 +1,20 @@
+channel,artifact,profile,lost_retracted,lost_not_retracted,logrank_p
+email,app_db_row,fullfs,0/4,0/4,1.0
+email,app_private_copy,fullfs,0/4,0/4,1.0
+email,logcat_line,fullfs,4/4,4/4,0.713742952998923
+email,logcat_line,stock,4/4,4/4,0.713742952998923
+email,usagestats,fullfs,4/4,4/4,0.713742952998923
+email,usagestats,stock,4/4,4/4,0.713742952998923
+matrix,app_log_line,fullfs,4/4,4/4,0.713742952998923
+matrix,app_private_copy,fullfs,2/2,2/2,0.08955507441364258
+matrix,notification_record,fullfs,2/2,2/2,0.08955507441364258
+matrix,notification_record,stock,2/2,2/2,0.08955507441364258
+matrix,usagestats,fullfs,3/3,4/4,0.9681897859276457
+matrix,usagestats,stock,3/3,4/4,0.9681897859276457
+xmpp,app_db_row,fullfs,0/4,0/4,1.0
+xmpp,app_private_copy,fullfs,0/4,0/4,1.0
+xmpp,usagestats,fullfs,4/4,4/4,0.8155643717399433
+xmpp,usagestats,stock,4/4,4/4,0.8155643717399433
+xmpp (autooff),app_db_row,fullfs,0/4,0/4,1.0
+xmpp (autooff),usagestats,fullfs,3/3,4/4,0.9681897859276457
+xmpp (autooff),usagestats,stock,3/3,4/4,0.9681897859276457

@@ -1,0 +1,54 @@
+{
+ "channel": "xmpp",
+ "extra": {
+  "as_document": false,
+  "as_document_effective": false,
+  "declared_mime": "image/webp",
+  "decoy_records": [
+   {
+    "device_path": "/sdcard/Pictures/media_fee09990.png",
+    "fmt": "png",
+    "nonce": "pcz1lugrzy",
+    "push_realtime_ns": 1795593581743189339
+   },
+   {
+    "device_path": "/sdcard/Pictures/media_e558a822.jpg",
+    "fmt": "jpeg",
+    "nonce": "pcs34ciqcw",
+    "push_realtime_ns": 1795593582835968673
+   },
+   {
+    "device_path": "/sdcard/Pictures/media_5ceba689.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pc8g0dje0n",
+    "push_realtime_ns": 1795593600117893306
+   },
+   {
+    "device_path": "/sdcard/Pictures/media_8400ffc1.mp3",
+    "fmt": "mp3",
+    "nonce": "pc85lk60ah",
+    "push_realtime_ns": 1795593608289764435
+   }
+  ],
+  "decoys": [
+   "pcz1lugrzy",
+   "pcs34ciqcw",
+   "pc8g0dje0n",
+   "pc85lk60ah"
+  ],
+  "protocol": "XEP-0363 upload + XEP-0066 OOB, plaintext (no OMEMO/aesgcm)",
+  "real_mime": "image/webp",
+  "sender": "stranger",
+  "sender_jid": "mallory@pc2.test",
+  "size": 14426,
+  "to": "rx@pc2.test",
+  "upload_ns": 945997000,
+  "url": "https://share.pc2.test:5281/file_share/01a211b7-c5f2-7f64-9d3a-29950caefe69/media_9da5473d.webp"
+ },
+ "filename": "media_9da5473d.webp",
+ "message_id": "6bc9bb47-96f8-428e-b2d5-cf2e752ebe55",
+ "sender_wall_ns": 1795593586925617000,
+ "server_ts_ms": null,
+ "sha256": "c6ae737c393acf02766f07c0c5c400258cceecf0fa0a783d9b63926c67bba618",
+ "trial_id": "pc740luiv1"
+}

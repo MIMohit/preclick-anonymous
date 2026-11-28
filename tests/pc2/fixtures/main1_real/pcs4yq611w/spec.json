@@ -1,0 +1,19 @@
+{
+ "app_state": "background",
+ "as_document": false,
+ "auto_download": true,
+ "channel": "matrix",
+ "condition": "open",
+ "declared_mime": null,
+ "device": "emulator-5554",
+ "fmt": "gif_anim",
+ "negative": false,
+ "noise": "low",
+ "notif_preview": true,
+ "rep": 0,
+ "run_id": "main1",
+ "seed": 128747445,
+ "sender": "contact",
+ "trial_id": "pcs4yq611w",
+ "window_s": 20.0
+}

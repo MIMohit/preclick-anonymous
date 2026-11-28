@@ -1,0 +1,30 @@
+{
+ "rate": "low",
+ "lambda_per_s": 0.05,
+ "decoys": [
+  {
+   "nonce": "pcbmienjzv",
+   "fmt": "jpeg",
+   "device_path": "/sdcard/Download/media_1178302f.jpg",
+   "push_realtime_ns": 1795593792229905502
+  },
+  {
+   "nonce": "pcc5xjwr1w",
+   "fmt": "mp3",
+   "device_path": "/sdcard/Pictures/media_729cebea.mp3",
+   "push_realtime_ns": 1795593820087412266
+  },
+  {
+   "nonce": "pcnjyfow0k",
+   "fmt": "png",
+   "device_path": "/sdcard/DCIM/Camera/media_3e2962b8.png",
+   "push_realtime_ns": 1795593820744079349
+  },
+  {
+   "nonce": "pc57056lja",
+   "fmt": "mp3",
+   "device_path": "/sdcard/DCIM/Camera/media_ee3f877a.mp3",
+   "push_realtime_ns": 1795593824503366726
+  }
+ ]
+}

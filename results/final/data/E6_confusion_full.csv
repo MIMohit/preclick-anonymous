@@ -1,0 +1,13 @@
+channel,real,declared,n,DELIVERED,PARSED,DECODED,processes,parsers,baseline
+email,heif,image/jpeg,2,2/2 (100%),0/2 (0%),0/2 (0%),none,none,none (n=2)
+email,mp4_h264,image/gif,2,2/2 (100%),0/2 (0%),0/2 (0%),none,none,none (n=2)
+email,png,application/octet-stream,2,2/2 (100%),2/2 (100%),2/2 (100%),com.b44t.messenger (2),com.b44t.messenger: bitmapfactory_dodecode; com.b44t.messenger: decodeBitmap,none (n=2)
+email,webp,image/jpeg,2,2/2 (100%),0/2 (0%),0/2 (0%),none,none,none (n=2)
+matrix,heif,image/jpeg,2,2/2 (100%),2/2 (100%),1/2 (50%),com.android.systemui (2),com.android.systemui: ImageDecoder#decodeDrawable; com.android.systemui: heif_decoder_init; com.android.systemui: jni_imagedecoder_create_fd; com.android.systemui: jni_imagedecoder_decodebitmap,com.android.systemui (2) (n=2)
+matrix,mp4_h264,image/gif,2,2/2 (100%),0/2 (0%),0/2 (0%),none,none,none (n=2)
+matrix,png,application/octet-stream,2,0/2 (0%),0/2 (0%),0/2 (0%),none,none,com.android.systemui (2) (n=2)
+matrix,webp,image/jpeg,2,2/2 (100%),2/2 (100%),2/2 (100%),com.android.systemui (2),com.android.systemui: ImageDecoder#decodeDrawable; com.android.systemui: extractGainmap; com.android.systemui: jni_imagedecoder_decodebitmap,com.android.systemui (2) (n=2)
+xmpp,heif,image/jpeg,2,2/2 (100%),2/2 (100%),2/2 (100%),com.android.systemui (2); eu.siacs.conversations (2); media.extractor (2); mediaserver (2),com.android.systemui: ImageDecoder#decodeDrawable; com.android.systemui: heif_decoder_init; com.android.systemui: jni_imagedecoder_decodebitmap; eu.siacs.conversations: decodeFileDescriptor; eu.siacs.,com.android.systemui (2); eu.siacs.conversations (2); media.extractor (2); mediaserver (2); media.swcodec (1) (n=2)
+xmpp,mp4_h264,image/gif,2,2/2 (100%),2/2 (100%),1/2 (50%),eu.siacs.conversations (2); media.extractor (1); media.swcodec (1); mediaserver (1),eu.siacs.conversations: jni_mmr_getframeattime; eu.siacs.conversations: jni_mmr_setdatasourcefd; media.extractor: ext_mp4_readmeta; media.extractor: ext_mp4_thumbsample; media.swcodec: c2_avc_oninit; ,eu.siacs.conversations (1) (n=2)
+xmpp,png,application/octet-stream,2,2/2 (100%),2/2 (100%),2/2 (100%),com.android.systemui (2); eu.siacs.conversations (2),com.android.systemui: ImageDecoder#decodeDrawable; com.android.systemui: sk_codec_make; com.android.systemui: sk_png_getpixels; eu.siacs.conversations: decodeFileDescriptor,com.android.systemui (1); eu.siacs.conversations (1) (n=2)
+xmpp,webp,image/jpeg,2,2/2 (100%),2/2 (100%),2/2 (100%),com.android.systemui (2); eu.siacs.conversations (2),com.android.systemui: ImageDecoder#decodeDrawable; com.android.systemui: jni_imagedecoder_decodebitmap; eu.siacs.conversations: decodeFileDescriptor,com.android.systemui (2); eu.siacs.conversations (2) (n=2)

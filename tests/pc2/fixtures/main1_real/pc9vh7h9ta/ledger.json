@@ -1,0 +1,33 @@
+{
+ "channel": "xmpp",
+ "extra": {
+  "as_document": false,
+  "as_document_effective": false,
+  "declared_mime": "audio/ogg",
+  "decoy_records": [
+   {
+    "device_path": "/sdcard/DCIM/Camera/media_207b639f.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pcfebfk6bj",
+    "push_realtime_ns": 1795593884939459317
+   }
+  ],
+  "decoys": [
+   "pcfebfk6bj"
+  ],
+  "protocol": "XEP-0363 upload + XEP-0066 OOB, plaintext (no OMEMO/aesgcm)",
+  "real_mime": "audio/ogg",
+  "sender": "contact",
+  "sender_jid": "alice@pc2.test",
+  "size": 20657,
+  "to": "rx@pc2.test",
+  "upload_ns": 934368000,
+  "url": "https://share.pc2.test:5281/file_share/01a211bb-e95c-75c4-87d7-65b7736db0f6/media_ce1c325a.ogg"
+ },
+ "filename": "media_ce1c325a.ogg",
+ "message_id": "e46fe25a-d936-4728-8ade-47ee7d5dc61c",
+ "sender_wall_ns": 1795593858107168000,
+ "server_ts_ms": null,
+ "sha256": "c4af09e3d8c2032847b77ee073ad12bdfd4fe8cfb7b3499d8173bac4eb9502d8",
+ "trial_id": "pc9vh7h9ta"
+}

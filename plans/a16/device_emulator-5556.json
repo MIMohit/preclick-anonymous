@@ -1,0 +1,11 @@
+{
+ "ro.product.model": "sdk_gphone64_arm64",
+ "ro.build.fingerprint": "google/sdk_gphone64_arm64/emu64a:16/BE2A.250530.026.F3/13894323:userdebug/dev-keys",
+ "ro.build.version.release": "16",
+ "ro.build.version.sdk": "36",
+ "ro.build.type": "userdebug",
+ "ro.build.version.security_patch": "2025-07-05",
+ "ro.product.cpu.abi": "arm64-v8a",
+ "kernel": "6.6.66-android15-8-gd0c43a640eab-ab13812146-4k",
+ "selinux": "Enforcing"
+}

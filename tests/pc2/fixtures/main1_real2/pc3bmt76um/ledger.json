@@ -1,0 +1,54 @@
+{
+ "channel": "matrix",
+ "extra": {
+  "content": {
+   "body": "media_df745baa.jpg",
+   "info": {
+    "h": 554,
+    "mimetype": "image/jpeg",
+    "size": 30592,
+    "w": 831
+   },
+   "msgtype": "m.image",
+   "url": "mxc://preclick.local/nPfAbePTkHTzPwmhiQYdQrIt"
+  },
+  "declared_mime": "image/jpeg",
+  "decoy_records": [
+   {
+    "device_path": "/sdcard/Download/media_1f6cbda8.png",
+    "fmt": "png",
+    "nonce": "pcxyd92zg3",
+    "push_realtime_ns": 1795593906357036057
+   },
+   {
+    "device_path": "/sdcard/DCIM/Camera/media_388ef166.mp3",
+    "fmt": "mp3",
+    "nonce": "pcjtegc7ch",
+    "push_realtime_ns": 1795593910502287809
+   },
+   {
+    "device_path": "/sdcard/DCIM/Camera/media_22dca859.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pc584wkwlh",
+    "push_realtime_ns": 1795593930699924652
+   }
+  ],
+  "decoys": [
+   "pcxyd92zg3",
+   "pcjtegc7ch",
+   "pc584wkwlh"
+  ],
+  "mxc": "mxc://preclick.local/nPfAbePTkHTzPwmhiQYdQrIt",
+  "new_room": false,
+  "real_mime": "image/jpeg",
+  "room_id": "!RB85IKA65bruT0NlIx9-RAoiSKWEZO6WDEQJJ2GF72w",
+  "sender_thumbnail": false,
+  "sender_user": "alice"
+ },
+ "filename": "media_df745baa.jpg",
+ "message_id": "$Qf3oGVou5mu6PF71gn8NMQVk-XEiaqc2q8D66rnv1Hs",
+ "sender_wall_ns": 1795593910500801000,
+ "server_ts_ms": 1795593910704,
+ "sha256": "86e9a41beefa92e67d8f313d54c0b276dcb1f66aa468068d5f9a41328569704d",
+ "trial_id": "pc3bmt76um"
+}

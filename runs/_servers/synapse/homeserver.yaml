@@ -1,0 +1,63 @@
+# Configuration file for Synapse.
+#
+# This is a YAML file: see [1] for a quick introduction. Note in particular
+# that *indentation is important*: all the elements of a list or dictionary
+# should have the same indentation.
+#
+# [1] https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html
+#
+# For more information on how to configure Synapse, including a complete accounting of
+# each option, go to docs/usage/configuration/config_documentation.md or
+# https://element-hq.github.io/synapse/latest/usage/configuration/config_documentation.html
+server_name: "preclick.local"
+pid_file: /data/homeserver.pid
+listeners:
+  - port: 8008
+    resources:
+    - compress: false
+      names:
+      - client
+      - federation
+    tls: false
+    type: http
+    x_forwarded: true
+database:
+  name: sqlite3
+  args:
+    database: /data/homeserver.db
+log_config: "/data/preclick.local.log.config"
+media_store_path: /data/media_store
+registration_shared_secret: "CHANGE_ME"
+report_stats: false
+macaroon_secret_key: "CHANGE_ME"
+form_secret: "CHANGE_ME"
+signing_key_path: "/data/preclick.local.signing.key"
+trusted_key_servers:
+  - server_name: "matrix.org"
+
+
+# vim:ft=yaml
+# ---- PreClick v2 test overrides (appended by matrix_server.sh) ----
+public_baseurl: "http://10.0.2.2:8008/"
+max_upload_size: 200M
+enable_registration: false
+url_preview_enabled: false
+encryption_enabled_by_default_for_room_type: "off"
+presence:
+  enabled: true
+rc_message: {per_second: 10000, burst_count: 100000}
+rc_registration: {per_second: 10000, burst_count: 100000}
+rc_login:
+  address: {per_second: 10000, burst_count: 100000}
+  account: {per_second: 10000, burst_count: 100000}
+  failed_attempts: {per_second: 10000, burst_count: 100000}
+rc_admin_redaction: {per_second: 10000, burst_count: 100000}
+rc_joins:
+  local: {per_second: 10000, burst_count: 100000}
+  remote: {per_second: 10000, burst_count: 100000}
+rc_invites:
+  per_room: {per_second: 10000, burst_count: 100000}
+  per_user: {per_second: 10000, burst_count: 100000}
+  per_issuer: {per_second: 10000, burst_count: 100000}
+rc_media_create: {per_second: 10000, burst_count: 100000}
+rc_3pid_validation: {per_second: 10000, burst_count: 100000}

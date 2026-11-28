@@ -1,0 +1,30 @@
+{
+ "rate": "low",
+ "lambda_per_s": 0.05,
+ "decoys": [
+  {
+   "nonce": "pcz1lugrzy",
+   "fmt": "png",
+   "device_path": "/sdcard/Pictures/media_fee09990.png",
+   "push_realtime_ns": 1795593581743189339
+  },
+  {
+   "nonce": "pcs34ciqcw",
+   "fmt": "jpeg",
+   "device_path": "/sdcard/Pictures/media_e558a822.jpg",
+   "push_realtime_ns": 1795593582835968673
+  },
+  {
+   "nonce": "pc8g0dje0n",
+   "fmt": "mp4_h264",
+   "device_path": "/sdcard/Pictures/media_5ceba689.mp4",
+   "push_realtime_ns": 1795593600117893306
+  },
+  {
+   "nonce": "pc85lk60ah",
+   "fmt": "mp3",
+   "device_path": "/sdcard/Pictures/media_8400ffc1.mp3",
+   "push_realtime_ns": 1795593608289764435
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "channel": "drop",
+ "extra": {
+  "decoy_records": [
+   {
+    "device_path": "/sdcard/Pictures/media_daf23a02.mp4",
+    "fmt": "mp4_h264",
+    "nonce": "pcdr7sm6az",
+    "push_realtime_ns": 1795585496141804034
+   }
+  ],
+  "decoys": [
+   "pcdr7sm6az"
+  ],
+  "device_path": "/sdcard/Pictures/media_bf2c0f82.jpg",
+  "push_done_realtime_ns": 1795585484461269445,
+  "scan": true,
+  "scan_requested_realtime_ns": 1795585484557010403,
+  "scan_result": [
+   "Broadcast completed: result=0"
+  ]
+ },
+ "filename": "media_bf2c0f82.jpg",
+ "message_id": null,
+ "sender_wall_ns": 1795585484803482000,
+ "server_ts_ms": null,
+ "sha256": "f1592fc170619b059f55461cb8dc373616c6a12b51bb00bb5cec312e80125968",
+ "trial_id": "pcym9ye4wq"
+}

@@ -1,0 +1,11 @@
+channel,role,stages,trials,formats
+matrix,SystemUI,"PARSED,DECODER_INIT,DECODED","12/80 (15%) [9, 24]","gif_anim,heif,jpeg,png,webp,webp_anim"
+xmpp,receiving app,"PARSED,DECODER_INIT,DECODED,THUMBNAIL","18/160 (11%) [7, 17]","gif_anim,heif,jpeg,mp3,mp4_h264,ogg_opus,png,webm_vp9,webp,webp_anim"
+xmpp,SystemUI,"PARSED,DECODER_INIT,DECODED","10/160 (6%) [3, 11]","gif_anim,heif,jpeg,png,webp,webp_anim"
+xmpp,media.extractor,"METADATA,PARSED,DECODER_INIT,DECODED,THUMBNAIL","8/160 (5%) [3, 10]","heif,mp3,mp4_h264,ogg_opus,webm_vp9"
+xmpp,mediaserver,"METADATA,PARSED,DECODER_INIT,DECODED,THUMBNAIL","8/160 (5%) [3, 10]","heif,mp3,mp4_h264,ogg_opus,webm_vp9"
+xmpp,media.swcodec,"DECODER_INIT,DECODED","4/160 (2%) [1, 6]","heif,mp4_h264,webm_vp9"
+drop_scan,MediaProvider,"METADATA,PARSED,DECODER_INIT,DECODED","30/30 (100%) [89, 100]","gif_anim,heif,jpeg,mp3,mp4_h264,ogg_opus,png,webm_vp9,webp,webp_anim"
+drop_scan,other app,"PARSED,DECODER_INIT,DECODED","21/30 (70%) [52, 83]","gif_anim,heif,jpeg,mp4_h264,png,webm_vp9,webp,webp_anim"
+drop_scan,media.extractor,"METADATA,PARSED","10/30 (33%) [19, 51]","heif,mp3,mp4_h264,ogg_opus"
+drop_scan,mediaserver,"METADATA,PARSED,DECODER_INIT,THUMBNAIL","10/30 (33%) [19, 51]","heif,mp3,mp4_h264,ogg_opus"

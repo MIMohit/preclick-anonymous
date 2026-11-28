@@ -1,0 +1,5 @@
+stage,trials,interim,final,gained,lost
+DELIVERED,45,15,15,0,0
+PARSED,45,15,15,0,0
+DECODED,45,13,13,0,0
+THUMBNAIL,45,1,1,0,0

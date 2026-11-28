@@ -1,0 +1,31 @@
+channel,fmt,n,with_T_int,pre,added_by_open,post_processes
+email,gif_anim,2,2,DELIVERED,PARSED (1),com.b44t.messenger (1)
+email,heif,2,2,DELIVERED,none,none
+email,jpeg,2,2,DELIVERED,"PARSED (1),DECODED (1)",com.b44t.messenger (1)
+email,mp3,2,2,DELIVERED,none,none
+email,mp4_h264,2,2,DELIVERED,"METADATA (1),PARSED (2),DECODER_INIT (1),DECODED (1),THUMBNAIL (2)",com.b44t.messenger (2); media.extractor (1); media.swcodec (1); mediaserver (1)
+email,ogg_opus,2,2,DELIVERED,PARSED (1),com.b44t.messenger (1)
+email,png,2,2,DELIVERED,"PARSED (2),DECODED (2)",com.b44t.messenger (2)
+email,webm_vp9,2,2,DELIVERED,"PARSED (2),DECODER_INIT (2),DECODED (2),THUMBNAIL (2)",com.b44t.messenger (2)
+email,webp,2,2,DELIVERED,"PARSED (2),DECODER_INIT (1),DECODED (2)",com.b44t.messenger (2)
+email,webp_anim,2,2,DELIVERED,"PARSED (1),DECODED (1)",com.b44t.messenger (1)
+matrix,gif_anim,2,2,"DELIVERED,PARSED,DECODED",none,im.vector.app (2)
+matrix,heif,2,2,"DELIVERED,PARSED,DECODER_INIT,DECODED",none,im.vector.app (2)
+matrix,jpeg,2,2,"DELIVERED,PARSED,DECODED",THUMBNAIL (1),im.vector.app (2)
+matrix,mp3,2,2,none,"DELIVERED (2),PARSED (2),DECODER_INIT (1),DECODED (2),THUMBNAIL (1)",com.google.android.apps.youtube.music (2); media.swcodec (2); media.extractor (1); mediaserver (1)
+matrix,mp4_h264,2,2,none,"DELIVERED (2),DECODED (1)",media.swcodec (1)
+matrix,ogg_opus,2,2,none,"DELIVERED (2),PARSED (2),DECODED (2),THUMBNAIL (2)",com.google.android.apps.youtube.music (2); media.swcodec (2)
+matrix,png,2,2,"DELIVERED,PARSED,DECODED",THUMBNAIL (2),im.vector.app (2)
+matrix,webm_vp9,2,2,none,"DELIVERED (2),PARSED (1),DECODER_INIT (1),DECODED (1)",media.extractor (1); media.swcodec (1); mediaserver (1)
+matrix,webp,2,2,"DELIVERED,PARSED,DECODED",THUMBNAIL (1),im.vector.app (2)
+matrix,webp_anim,2,2,"DELIVERED,PARSED,DECODED",none,im.vector.app (2)
+xmpp,gif_anim,2,2,"DELIVERED,PARSED,DECODED",none,none
+xmpp,heif,2,2,"DELIVERED,PARSED,DECODER_INIT,DECODED,THUMBNAIL","DELIVERED (1),PARSED (1),DECODER_INIT (1),DECODED (1)",com.android.systemui (1); eu.siacs.conversations (1)
+xmpp,jpeg,2,2,"DELIVERED,PARSED,DECODED","DELIVERED (1),INDEXED (1),PARSED (1),DECODED (1)",com.android.systemui (1); eu.siacs.conversations (1)
+xmpp,mp3,2,2,"DELIVERED,METADATA,PARSED",none,none
+xmpp,mp4_h264,2,2,"DELIVERED,PARSED,DECODER_INIT,DECODED,THUMBNAIL",none,none
+xmpp,ogg_opus,2,2,"DELIVERED,METADATA,PARSED",none,none
+xmpp,png,2,2,"DELIVERED,PARSED,DECODED",none,none
+xmpp,webm_vp9,2,2,"DELIVERED,PARSED,DECODER_INIT,DECODED,THUMBNAIL","DELIVERED (1),PARSED (1),THUMBNAIL (1)",eu.siacs.conversations (1)
+xmpp,webp,2,2,"DELIVERED,PARSED,DECODED",none,none
+xmpp,webp_anim,2,2,"DELIVERED,PARSED,DECODED",THUMBNAIL (1),com.google.android.apps.photos (1); eu.siacs.conversations (1)

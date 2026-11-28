@@ -1,0 +1,8 @@
+{
+ "t_start_realtime_ns": 1795592793931744047,
+ "t_stop_realtime_ns": 1795592817153351871,
+ "input_events_total": 0,
+ "clean": true,
+ "interaction": null,
+ "_trimmed": "real witness.json reduced to summary/interaction keys for the fixture"
+}

@@ -1,0 +1,19 @@
+{
+ "app_state": "background",
+ "as_document": false,
+ "auto_download": true,
+ "channel": "drop",
+ "condition": "pre",
+ "declared_mime": null,
+ "device": "emulator-5554",
+ "fmt": "mp3",
+ "negative": false,
+ "noise": "low",
+ "notif_preview": true,
+ "rep": 0,
+ "run_id": "pilot1",
+ "seed": 697108214,
+ "sender": "contact",
+ "trial_id": "pc124tyxdc",
+ "window_s": 12.0
+}

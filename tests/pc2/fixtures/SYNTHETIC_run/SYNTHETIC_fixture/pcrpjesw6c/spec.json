@@ -1,0 +1,1 @@
+{"app_state": "stopped", "as_document": false, "auto_download": true, "channel": "email", "condition": "pre", "declared_mime": null, "device": "SYNTHETIC", "fmt": "jpeg", "negative": true, "noise": "low", "notif_preview": true, "rep": 0, "run_id": "SYNTHETIC_fixture", "seed": 1234, "sender": "stranger", "trial_id": "pcrpjesw6c", "window_s": 20.0}

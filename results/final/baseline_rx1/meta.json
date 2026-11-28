@@ -1,0 +1,9 @@
+{
+ "n_trials": 202,
+ "device": "emulator-5554",
+ "aleapp_rows_total": 229,
+ "unavailable_stages": [
+  "NOTIFIED"
+ ],
+ "note": "ALEAPP sees the end-of-run device state; PreClick collected per trial."
+}

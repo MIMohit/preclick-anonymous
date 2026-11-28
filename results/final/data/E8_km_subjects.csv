@@ -1,0 +1,141 @@
+group,channel,cls,profile,item,fmt,retracted,last_present,first_absent,first_absent_checkpoint,censored,reappeared,run
+email|app_private_copy|fullfs,email,app_private_copy,fullfs,pcda9foi62,ogg_opus,True,86728.5,,,True,False,surv_email
+email|notification_record|fullfs,email,notification_record,fullfs,pcda9foi62,ogg_opus,True,3924.9,3970.7,restart,False,False,surv_email
+email|app_db_row|fullfs,email,app_db_row,fullfs,pcda9foi62,ogg_opus,True,86728.5,,,True,False,surv_email
+email|logcat_line|fullfs,email,logcat_line,fullfs,pcda9foi62,ogg_opus,True,3989.8,4111.8,reboot,False,False,surv_email
+email|usagestats|fullfs,email,usagestats,fullfs,pcda9foi62,ogg_opus,True,4111.8,86728.5,+24h,False,False,surv_email
+email|app_private_copy|fullfs,email,app_private_copy,fullfs,pcq1j613ct,webp_anim,False,86687.0,,,True,False,surv_email
+email|app_db_row|fullfs,email,app_db_row,fullfs,pcq1j613ct,webp_anim,False,86687.0,,,True,False,surv_email
+email|logcat_line|fullfs,email,logcat_line,fullfs,pcq1j613ct,webp_anim,False,3948.2,4070.2,reboot,False,False,surv_email
+email|usagestats|fullfs,email,usagestats,fullfs,pcq1j613ct,webp_anim,False,4070.2,86687.0,+24h,False,False,surv_email
+email|app_private_copy|fullfs,email,app_private_copy,fullfs,pc97bbhcv7,webp_anim,False,86646.4,,,True,False,surv_email
+email|app_db_row|fullfs,email,app_db_row,fullfs,pc97bbhcv7,webp_anim,False,86646.4,,,True,False,surv_email
+email|logcat_line|fullfs,email,logcat_line,fullfs,pc97bbhcv7,webp_anim,False,3907.6,4029.6,reboot,False,False,surv_email
+email|usagestats|fullfs,email,usagestats,fullfs,pc97bbhcv7,webp_anim,False,4029.6,86646.4,+24h,False,False,surv_email
+email|app_private_copy|fullfs,email,app_private_copy,fullfs,pcbfvdjxgc,mp4_h264,False,86605.1,,,True,False,surv_email
+email|app_db_row|fullfs,email,app_db_row,fullfs,pcbfvdjxgc,mp4_h264,False,86605.1,,,True,False,surv_email
+email|logcat_line|fullfs,email,logcat_line,fullfs,pcbfvdjxgc,mp4_h264,False,3866.3,3988.3,reboot,False,False,surv_email
+email|usagestats|fullfs,email,usagestats,fullfs,pcbfvdjxgc,mp4_h264,False,3988.3,86605.1,+24h,False,False,surv_email
+email|app_private_copy|fullfs,email,app_private_copy,fullfs,pcwrzdqpkz,mp4_h264,False,86561.6,,,True,False,surv_email
+email|app_db_row|fullfs,email,app_db_row,fullfs,pcwrzdqpkz,mp4_h264,False,86561.6,,,True,False,surv_email
+email|logcat_line|fullfs,email,logcat_line,fullfs,pcwrzdqpkz,mp4_h264,False,3822.8,3944.8,reboot,False,False,surv_email
+email|usagestats|fullfs,email,usagestats,fullfs,pcwrzdqpkz,mp4_h264,False,3944.8,86561.6,+24h,False,False,surv_email
+email|app_private_copy|fullfs,email,app_private_copy,fullfs,pcrhslxptl,ogg_opus,True,86518.1,,,True,False,surv_email
+email|notification_record|fullfs,email,notification_record,fullfs,pcrhslxptl,ogg_opus,True,3714.4,3760.2,restart,False,False,surv_email
+email|app_db_row|fullfs,email,app_db_row,fullfs,pcrhslxptl,ogg_opus,True,86518.1,,,True,False,surv_email
+email|logcat_line|fullfs,email,logcat_line,fullfs,pcrhslxptl,ogg_opus,True,3779.3,3901.3,reboot,False,False,surv_email
+email|usagestats|fullfs,email,usagestats,fullfs,pcrhslxptl,ogg_opus,True,3901.3,86518.1,+24h,False,False,surv_email
+email|app_private_copy|fullfs,email,app_private_copy,fullfs,pc1kx40txx,jpeg,True,86478.0,,,True,False,surv_email
+email|app_db_row|fullfs,email,app_db_row,fullfs,pc1kx40txx,jpeg,True,86478.0,,,True,False,surv_email
+email|logcat_line|fullfs,email,logcat_line,fullfs,pc1kx40txx,jpeg,True,3739.3,3861.3,reboot,False,False,surv_email
+email|usagestats|fullfs,email,usagestats,fullfs,pc1kx40txx,jpeg,True,3861.3,86478.0,+24h,False,False,surv_email
+email|app_private_copy|fullfs,email,app_private_copy,fullfs,pcp1t04cvt,jpeg,True,86436.0,,,True,False,surv_email
+email|app_db_row|fullfs,email,app_db_row,fullfs,pcp1t04cvt,jpeg,True,86436.0,,,True,False,surv_email
+email|logcat_line|fullfs,email,logcat_line,fullfs,pcp1t04cvt,jpeg,True,3697.3,3819.3,reboot,False,False,surv_email
+email|usagestats|fullfs,email,usagestats,fullfs,pcp1t04cvt,jpeg,True,3819.3,86436.0,+24h,False,False,surv_email
+email|notification_record|stock,email,notification_record,stock,pcda9foi62,ogg_opus,True,3924.9,3970.7,restart,False,False,surv_email
+email|logcat_line|stock,email,logcat_line,stock,pcda9foi62,ogg_opus,True,3989.8,4111.8,reboot,False,False,surv_email
+email|usagestats|stock,email,usagestats,stock,pcda9foi62,ogg_opus,True,4111.8,86728.5,+24h,False,False,surv_email
+email|logcat_line|stock,email,logcat_line,stock,pcq1j613ct,webp_anim,False,3948.2,4070.2,reboot,False,False,surv_email
+email|usagestats|stock,email,usagestats,stock,pcq1j613ct,webp_anim,False,4070.2,86687.0,+24h,False,False,surv_email
+email|logcat_line|stock,email,logcat_line,stock,pc97bbhcv7,webp_anim,False,3907.6,4029.6,reboot,False,False,surv_email
+email|usagestats|stock,email,usagestats,stock,pc97bbhcv7,webp_anim,False,4029.6,86646.4,+24h,False,False,surv_email
+email|logcat_line|stock,email,logcat_line,stock,pcbfvdjxgc,mp4_h264,False,3866.3,3988.3,reboot,False,False,surv_email
+email|usagestats|stock,email,usagestats,stock,pcbfvdjxgc,mp4_h264,False,3988.3,86605.1,+24h,False,False,surv_email
+email|logcat_line|stock,email,logcat_line,stock,pcwrzdqpkz,mp4_h264,False,3822.8,3944.8,reboot,False,False,surv_email
+email|usagestats|stock,email,usagestats,stock,pcwrzdqpkz,mp4_h264,False,3944.8,86561.6,+24h,False,False,surv_email
+email|notification_record|stock,email,notification_record,stock,pcrhslxptl,ogg_opus,True,3714.4,3760.2,restart,False,False,surv_email
+email|logcat_line|stock,email,logcat_line,stock,pcrhslxptl,ogg_opus,True,3779.3,3901.3,reboot,False,False,surv_email
+email|usagestats|stock,email,usagestats,stock,pcrhslxptl,ogg_opus,True,3901.3,86518.1,+24h,False,False,surv_email
+email|logcat_line|stock,email,logcat_line,stock,pc1kx40txx,jpeg,True,3739.3,3861.3,reboot,False,False,surv_email
+email|usagestats|stock,email,usagestats,stock,pc1kx40txx,jpeg,True,3861.3,86478.0,+24h,False,False,surv_email
+email|logcat_line|stock,email,logcat_line,stock,pcp1t04cvt,jpeg,True,3697.3,3819.3,reboot,False,False,surv_email
+email|usagestats|stock,email,usagestats,stock,pcp1t04cvt,jpeg,True,3819.3,86436.0,+24h,False,False,surv_email
+matrix|app_log_line|fullfs,matrix,app_log_line,fullfs,pcda9foi62,ogg_opus,True,4012.9,4032.5,cache_clear,False,False,surv_matrix
+matrix|usagestats|fullfs,matrix,usagestats,fullfs,pcda9foi62,ogg_opus,True,4164.7,86775.1,+24h,False,False,surv_matrix
+matrix|app_private_copy|fullfs,matrix,app_private_copy,fullfs,pcq1j613ct,webp_anim,False,3973.5,3993.1,cache_clear,False,False,surv_matrix
+matrix|notification_record|fullfs,matrix,notification_record,fullfs,pcq1j613ct,webp_anim,False,3923.0,3973.5,restart,False,False,surv_matrix
+matrix|app_log_line|fullfs,matrix,app_log_line,fullfs,pcq1j613ct,webp_anim,False,3973.5,3993.1,cache_clear,False,False,surv_matrix
+matrix|usagestats|fullfs,matrix,usagestats,fullfs,pcq1j613ct,webp_anim,False,4125.3,86735.7,+24h,False,False,surv_matrix
+matrix|app_private_copy|fullfs,matrix,app_private_copy,fullfs,pc97bbhcv7,webp_anim,False,3934.7,3954.3,cache_clear,False,False,surv_matrix
+matrix|notification_record|fullfs,matrix,notification_record,fullfs,pc97bbhcv7,webp_anim,False,3884.2,3934.7,restart,False,False,surv_matrix
+matrix|app_log_line|fullfs,matrix,app_log_line,fullfs,pc97bbhcv7,webp_anim,False,3934.7,3954.3,cache_clear,False,False,surv_matrix
+matrix|usagestats|fullfs,matrix,usagestats,fullfs,pc97bbhcv7,webp_anim,False,4086.5,86696.9,+24h,False,False,surv_matrix
+matrix|app_log_line|fullfs,matrix,app_log_line,fullfs,pcbfvdjxgc,mp4_h264,False,3885.8,3905.4,cache_clear,False,False,surv_matrix
+matrix|usagestats|fullfs,matrix,usagestats,fullfs,pcbfvdjxgc,mp4_h264,False,4037.6,86648.1,+24h,False,False,surv_matrix
+matrix|app_log_line|fullfs,matrix,app_log_line,fullfs,pcwrzdqpkz,mp4_h264,False,3831.3,3850.9,cache_clear,False,False,surv_matrix
+matrix|usagestats|fullfs,matrix,usagestats,fullfs,pcwrzdqpkz,mp4_h264,False,3983.1,86593.5,+24h,False,False,surv_matrix
+matrix|app_log_line|fullfs,matrix,app_log_line,fullfs,pcrhslxptl,ogg_opus,True,3778.5,3798.0,cache_clear,False,False,surv_matrix
+matrix|usagestats|fullfs,matrix,usagestats,fullfs,pcrhslxptl,ogg_opus,True,3930.2,86540.7,+24h,False,False,surv_matrix
+matrix|app_private_copy|fullfs,matrix,app_private_copy,fullfs,pc1kx40txx,jpeg,True,3729.7,3749.3,cache_clear,False,False,surv_matrix
+matrix|notification_record|fullfs,matrix,notification_record,fullfs,pc1kx40txx,jpeg,True,679.2,751.2,retract,False,False,surv_matrix
+matrix|app_log_line|fullfs,matrix,app_log_line,fullfs,pc1kx40txx,jpeg,True,3729.7,3749.3,cache_clear,False,False,surv_matrix
+matrix|usagestats|fullfs,matrix,usagestats,fullfs,pc1kx40txx,jpeg,True,3881.5,86492.0,+24h,False,False,surv_matrix
+matrix|app_private_copy|fullfs,matrix,app_private_copy,fullfs,pcp1t04cvt,jpeg,True,3669.0,3688.6,cache_clear,False,False,surv_matrix
+matrix|notification_record|fullfs,matrix,notification_record,fullfs,pcp1t04cvt,jpeg,True,618.5,690.5,retract,False,False,surv_matrix
+matrix|app_log_line|fullfs,matrix,app_log_line,fullfs,pcp1t04cvt,jpeg,True,3669.0,3688.6,cache_clear,False,False,surv_matrix
+matrix|usagestats|stock,matrix,usagestats,stock,pcda9foi62,ogg_opus,True,4164.7,86775.1,+24h,False,False,surv_matrix
+matrix|notification_record|stock,matrix,notification_record,stock,pcq1j613ct,webp_anim,False,3923.0,3973.5,restart,False,False,surv_matrix
+matrix|usagestats|stock,matrix,usagestats,stock,pcq1j613ct,webp_anim,False,4125.3,86735.7,+24h,False,False,surv_matrix
+matrix|notification_record|stock,matrix,notification_record,stock,pc97bbhcv7,webp_anim,False,3884.2,3934.7,restart,False,False,surv_matrix
+matrix|usagestats|stock,matrix,usagestats,stock,pc97bbhcv7,webp_anim,False,4086.5,86696.9,+24h,False,False,surv_matrix
+matrix|usagestats|stock,matrix,usagestats,stock,pcbfvdjxgc,mp4_h264,False,4037.6,86648.1,+24h,False,False,surv_matrix
+matrix|usagestats|stock,matrix,usagestats,stock,pcwrzdqpkz,mp4_h264,False,3983.1,86593.5,+24h,False,False,surv_matrix
+matrix|usagestats|stock,matrix,usagestats,stock,pcrhslxptl,ogg_opus,True,3930.2,86540.7,+24h,False,False,surv_matrix
+matrix|notification_record|stock,matrix,notification_record,stock,pc1kx40txx,jpeg,True,679.2,751.2,retract,False,False,surv_matrix
+matrix|usagestats|stock,matrix,usagestats,stock,pc1kx40txx,jpeg,True,3881.5,86492.0,+24h,False,False,surv_matrix
+matrix|notification_record|stock,matrix,notification_record,stock,pcp1t04cvt,jpeg,True,618.5,690.5,retract,False,False,surv_matrix
+xmpp|app_private_copy|fullfs,xmpp,app_private_copy,fullfs,pcewpuhoz3,jpeg,True,86728.4,,,True,False,surv_xmpp
+xmpp|app_db_row|fullfs,xmpp,app_db_row,fullfs,pcewpuhoz3,jpeg,True,86728.4,,,True,False,surv_xmpp
+xmpp|usagestats|fullfs,xmpp,usagestats,fullfs,pcewpuhoz3,jpeg,True,4111.5,86728.4,+24h,False,False,surv_xmpp
+xmpp|app_private_copy|fullfs,xmpp,app_private_copy,fullfs,pcjsbc2hcu,webp_anim,False,86686.9,,,True,False,surv_xmpp
+xmpp|app_db_row|fullfs,xmpp,app_db_row,fullfs,pcjsbc2hcu,webp_anim,False,86686.9,,,True,False,surv_xmpp
+xmpp|usagestats|fullfs,xmpp,usagestats,fullfs,pcjsbc2hcu,webp_anim,False,4070.0,86686.9,+24h,False,False,surv_xmpp
+xmpp|app_private_copy|fullfs,xmpp,app_private_copy,fullfs,pca58ujc81,mp4_h264,False,86644.1,,,True,False,surv_xmpp
+xmpp|app_db_row|fullfs,xmpp,app_db_row,fullfs,pca58ujc81,mp4_h264,False,86644.1,,,True,False,surv_xmpp
+xmpp|usagestats|fullfs,xmpp,usagestats,fullfs,pca58ujc81,mp4_h264,False,4027.1,86644.1,+24h,False,False,surv_xmpp
+xmpp|app_private_copy|fullfs,xmpp,app_private_copy,fullfs,pco2lz9qs8,ogg_opus,True,86602.1,,,True,False,surv_xmpp
+xmpp|app_db_row|fullfs,xmpp,app_db_row,fullfs,pco2lz9qs8,ogg_opus,True,86602.1,,,True,False,surv_xmpp
+xmpp|usagestats|fullfs,xmpp,usagestats,fullfs,pco2lz9qs8,ogg_opus,True,3985.2,86602.1,+24h,False,False,surv_xmpp
+xmpp|app_private_copy|fullfs,xmpp,app_private_copy,fullfs,pc72u2riii,mp4_h264,False,86558.2,,,True,False,surv_xmpp
+xmpp|app_db_row|fullfs,xmpp,app_db_row,fullfs,pc72u2riii,mp4_h264,False,86558.2,,,True,False,surv_xmpp
+xmpp|usagestats|fullfs,xmpp,usagestats,fullfs,pc72u2riii,mp4_h264,False,3941.2,86558.2,+24h,False,False,surv_xmpp
+xmpp|app_private_copy|fullfs,xmpp,app_private_copy,fullfs,pcngonlc2j,ogg_opus,True,86516.6,,,True,False,surv_xmpp
+xmpp|app_db_row|fullfs,xmpp,app_db_row,fullfs,pcngonlc2j,ogg_opus,True,86516.6,,,True,False,surv_xmpp
+xmpp|usagestats|fullfs,xmpp,usagestats,fullfs,pcngonlc2j,ogg_opus,True,3899.6,86516.6,+24h,False,False,surv_xmpp
+xmpp|app_private_copy|fullfs,xmpp,app_private_copy,fullfs,pcycg2ohcz,webp_anim,True,86474.8,,,True,False,surv_xmpp
+xmpp|app_db_row|fullfs,xmpp,app_db_row,fullfs,pcycg2ohcz,webp_anim,True,86474.8,,,True,False,surv_xmpp
+xmpp|usagestats|fullfs,xmpp,usagestats,fullfs,pcycg2ohcz,webp_anim,True,3857.8,86474.8,+24h,False,False,surv_xmpp
+xmpp|app_private_copy|fullfs,xmpp,app_private_copy,fullfs,pc6o4mp02x,jpeg,False,86432.9,,,True,False,surv_xmpp
+xmpp|app_db_row|fullfs,xmpp,app_db_row,fullfs,pc6o4mp02x,jpeg,False,86432.9,,,True,False,surv_xmpp
+xmpp|usagestats|fullfs,xmpp,usagestats,fullfs,pc6o4mp02x,jpeg,False,3815.9,86432.9,+24h,False,False,surv_xmpp
+xmpp|usagestats|stock,xmpp,usagestats,stock,pcewpuhoz3,jpeg,True,4111.5,86728.4,+24h,False,False,surv_xmpp
+xmpp|usagestats|stock,xmpp,usagestats,stock,pcjsbc2hcu,webp_anim,False,4070.0,86686.9,+24h,False,False,surv_xmpp
+xmpp|usagestats|stock,xmpp,usagestats,stock,pca58ujc81,mp4_h264,False,4027.1,86644.1,+24h,False,False,surv_xmpp
+xmpp|usagestats|stock,xmpp,usagestats,stock,pco2lz9qs8,ogg_opus,True,3985.2,86602.1,+24h,False,False,surv_xmpp
+xmpp|usagestats|stock,xmpp,usagestats,stock,pc72u2riii,mp4_h264,False,3941.2,86558.2,+24h,False,False,surv_xmpp
+xmpp|usagestats|stock,xmpp,usagestats,stock,pcngonlc2j,ogg_opus,True,3899.6,86516.6,+24h,False,False,surv_xmpp
+xmpp|usagestats|stock,xmpp,usagestats,stock,pcycg2ohcz,webp_anim,True,3857.8,86474.8,+24h,False,False,surv_xmpp
+xmpp|usagestats|stock,xmpp,usagestats,stock,pc6o4mp02x,jpeg,False,3815.9,86432.9,+24h,False,False,surv_xmpp
+xmpp (autooff)|app_db_row|fullfs,xmpp (autooff),app_db_row,fullfs,pcda9foi62,ogg_opus,True,86727.0,,,True,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|fullfs,xmpp (autooff),usagestats,fullfs,pcda9foi62,ogg_opus,True,4125.1,86727.0,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|app_db_row|fullfs,xmpp (autooff),app_db_row,fullfs,pcq1j613ct,webp_anim,False,86684.0,,,True,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|fullfs,xmpp (autooff),usagestats,fullfs,pcq1j613ct,webp_anim,False,4082.0,86684.0,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|app_db_row|fullfs,xmpp (autooff),app_db_row,fullfs,pc97bbhcv7,webp_anim,False,86641.8,,,True,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|fullfs,xmpp (autooff),usagestats,fullfs,pc97bbhcv7,webp_anim,False,4039.8,86641.8,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|app_db_row|fullfs,xmpp (autooff),app_db_row,fullfs,pcbfvdjxgc,mp4_h264,False,86596.0,,,True,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|fullfs,xmpp (autooff),usagestats,fullfs,pcbfvdjxgc,mp4_h264,False,3994.0,86596.0,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|app_db_row|fullfs,xmpp (autooff),app_db_row,fullfs,pcwrzdqpkz,mp4_h264,False,86552.3,,,True,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|fullfs,xmpp (autooff),usagestats,fullfs,pcwrzdqpkz,mp4_h264,False,3950.3,86552.3,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|app_db_row|fullfs,xmpp (autooff),app_db_row,fullfs,pcrhslxptl,ogg_opus,True,86512.9,,,True,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|fullfs,xmpp (autooff),usagestats,fullfs,pcrhslxptl,ogg_opus,True,3910.9,86512.9,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|app_db_row|fullfs,xmpp (autooff),app_db_row,fullfs,pc1kx40txx,jpeg,True,86471.9,,,True,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|fullfs,xmpp (autooff),usagestats,fullfs,pc1kx40txx,jpeg,True,3869.9,86471.9,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|app_db_row|fullfs,xmpp (autooff),app_db_row,fullfs,pcp1t04cvt,jpeg,True,86430.7,,,True,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|stock,xmpp (autooff),usagestats,stock,pcda9foi62,ogg_opus,True,4125.1,86727.0,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|stock,xmpp (autooff),usagestats,stock,pcq1j613ct,webp_anim,False,4082.0,86684.0,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|stock,xmpp (autooff),usagestats,stock,pc97bbhcv7,webp_anim,False,4039.8,86641.8,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|stock,xmpp (autooff),usagestats,stock,pcbfvdjxgc,mp4_h264,False,3994.0,86596.0,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|stock,xmpp (autooff),usagestats,stock,pcwrzdqpkz,mp4_h264,False,3950.3,86552.3,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|stock,xmpp (autooff),usagestats,stock,pcrhslxptl,ogg_opus,True,3910.9,86512.9,+24h,False,False,surv_xmpp_autooff
+xmpp (autooff)|usagestats|stock,xmpp (autooff),usagestats,stock,pc1kx40txx,jpeg,True,3869.9,86471.9,+24h,False,False,surv_xmpp_autooff

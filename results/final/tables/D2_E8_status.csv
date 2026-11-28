@@ -1,0 +1,5 @@
+run,channel,items,done,pending
+surv_email,email,8,"t0,+10min,retract,+1h,restart,cache_clear,reboot,+24h",none
+surv_matrix,matrix,8,"t0,+10min,retract,+1h,restart,cache_clear,reboot,+24h",none
+surv_xmpp,xmpp,8,"t0,+10min,retract,+1h,restart,cache_clear,reboot,+24h",none
+surv_xmpp_autooff,xmpp,8,"t0,+10min,retract,+1h,restart,cache_clear,reboot,+24h",none

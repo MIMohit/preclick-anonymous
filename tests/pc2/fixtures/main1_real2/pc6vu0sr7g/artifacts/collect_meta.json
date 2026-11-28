@@ -1,0 +1,33 @@
+{
+ "profile": "fullfs",
+ "packages": [
+  "im.vector.app"
+ ],
+ "private_paths": [
+  "/data/data/im.vector.app",
+  "/data/user_de/0/im.vector.app",
+  "/sdcard/Android/data/im.vector.app",
+  "/sdcard/Android/media/im.vector.app"
+ ],
+ "collected_at_realtime_ns": 1795593048489272606,
+ "errors": [],
+ "tz_offset": "+0600",
+ "timezone": "Asia/Dhaka",
+ "t_start_realtime_ns": 1795593024676750761,
+ "logcat_lines": 885,
+ "files_candidates": 17,
+ "files_truncated": false,
+ "files": {
+  "pulled": 17,
+  "requested": 17,
+  "error": null
+ },
+ "thumbnail_dirs": [
+  "/storage/emulated/0/Movies",
+  "/storage/emulated/0/Movies/.thumbnails",
+  "/storage/emulated/0/Music",
+  "/storage/emulated/0/Music/.thumbnails",
+  "/storage/emulated/0/Pictures",
+  "/storage/emulated/0/Pictures/.thumbnails"
+ ]
+}

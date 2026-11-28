@@ -1,0 +1,7 @@
+channel,sender,n15,n16,DELIVERED,INDEXED,METADATA,PARSED,DECODER_INIT,DECODED,THUMBNAIL,processes_A15,processes_A16,differs
+matrix,contact,20,20,12/20 | 12/20,0/20 | 0/20,0/20 | 0/20,12/20 | 12/20,2/20 | 2/20,12/20 | 12/20,0/20 | 0/20,com.android.systemui,com.android.systemui,no
+matrix,stranger,20,20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,none,none,no
+xmpp,contact,20,20,16/20 | 20/20,0/20 | 0/20,3/20 | 3/20,16/20 | 20/20,3/20 | 6/20,11/20 | 15/20,4/20 | 4/20,"com.android.systemui,eu.siacs.conversations,media.extractor,media.swcodec,mediaserver","com.android.systemui,eu.siacs.conversations,media.extractor,media.swcodec,mediaserver","DELIVERED, PARSED, DECODER_INIT, DECODED"
+xmpp,stranger,20,20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,none,none,no
+email,contact,20,20,20/20 | 20/20,0/20 | 0/20,0/20 | 0/20,0/20 | 3/20,0/20 | 1/20,0/20 | 3/20,0/20 | 0/20,none,"com.b44t.messenger,media.extractor,media.swcodec,mediaserver","PARSED, DECODER_INIT, DECODED, proc:com.b44t.messenger,media.extractor,media.swcodec,mediaserver"
+email,stranger,20,20,20/20 | 20/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,0/20 | 0/20,none,none,no

@@ -1,0 +1,7 @@
+{
+ "generated": "2026-11-27 10:52",
+ "git": "1d15705",
+ "inputs": "runs/main1 (618 trials; reprocess 2026-11-25T22:32:37, git 5b34639, errors 0), runs/a16 (202), runs/e9_overhead, runs/surv_*, ALEAPP",
+ "warnings": [],
+ "n_findings": 201
+}

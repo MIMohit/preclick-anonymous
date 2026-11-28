@@ -1,0 +1,19 @@
+{
+ "app_state": "background",
+ "as_document": false,
+ "auto_download": true,
+ "channel": "drop_scan",
+ "condition": "pre",
+ "declared_mime": null,
+ "device": "emulator-5554",
+ "fmt": "jpeg",
+ "negative": false,
+ "noise": "low",
+ "notif_preview": true,
+ "rep": 0,
+ "run_id": "pilot1",
+ "seed": 946478211,
+ "sender": "contact",
+ "trial_id": "pcym9ye4wq",
+ "window_s": 12.0
+}

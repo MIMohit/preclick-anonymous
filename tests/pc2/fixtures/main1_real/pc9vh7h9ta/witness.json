@@ -1,0 +1,26 @@
+{
+ "t_start_realtime_ns": 1795593854083736656,
+ "t_stop_realtime_ns": 1795593895909333572,
+ "input_events_total": 2,
+ "clean": false,
+ "interaction": {
+  "detail": {
+   "focus_after_launch": "mCurrentFocus=Window{17e511c u0 eu.siacs.conversations/eu.siacs.conversations.ui.ConversationsActivity}",
+   "focus_after_tap": "mCurrentFocus=Window{cf4c19d u0 com.google.android.apps.photos/com.google.android.apps.photos.pager.HostPhotoPagerActivity}",
+   "focus_before_launch": "mCurrentFocus=Window{7aa58c9 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}",
+   "peer": "alice@pc2.test",
+   "t_tap_realtime_ns": 1795593882709586524,
+   "tap_witnessed": true,
+   "target": "id/message_image",
+   "xy": [
+    414,
+    2061
+   ]
+  },
+  "method": "open_chat_tap_media",
+  "t_int_boot_ns": 1446990039552,
+  "t_int_realtime_ns": 1795593879418174648,
+  "witnessed": true
+ },
+ "_trimmed": "real witness.json reduced to summary/interaction keys for the fixture"
+}

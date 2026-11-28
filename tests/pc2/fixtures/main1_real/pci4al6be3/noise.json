@@ -1,0 +1,48 @@
+{
+ "rate": "high",
+ "lambda_per_s": 0.2,
+ "decoys": [
+  {
+   "nonce": "pcgjc7qnpn",
+   "fmt": "mp4_h264",
+   "device_path": "/sdcard/Download/media_c96d0734.mp4",
+   "push_realtime_ns": 1795592795369331110
+  },
+  {
+   "nonce": "pcyb40dnkt",
+   "fmt": "mp4_h264",
+   "device_path": "/sdcard/Pictures/media_8def4c9f.mp4",
+   "push_realtime_ns": 1795592799628923988
+  },
+  {
+   "nonce": "pc8smajay1",
+   "fmt": "mp4_h264",
+   "device_path": "/sdcard/DCIM/Camera/media_60b6853f.mp4",
+   "push_realtime_ns": 1795592813135703577
+  },
+  {
+   "nonce": "pcvazpj6ht",
+   "fmt": "mp3",
+   "device_path": "/sdcard/Pictures/media_6b391714.mp3",
+   "push_realtime_ns": 1795592815889028787
+  },
+  {
+   "nonce": "pcrdjicbq9",
+   "fmt": "mp4_h264",
+   "device_path": "/sdcard/DCIM/Camera/media_f6929e6d.mp4",
+   "push_realtime_ns": 1795592819366165497
+  },
+  {
+   "nonce": "pcjgofmxmi",
+   "fmt": "jpeg",
+   "device_path": "/sdcard/Pictures/media_43e5eaa3.jpg",
+   "push_realtime_ns": 1795592823893953874
+  },
+  {
+   "nonce": "pcn2josymj",
+   "fmt": "mp4_h264",
+   "device_path": "/sdcard/DCIM/Camera/media_4c932e80.mp4",
+   "push_realtime_ns": 1795592832434990628
+  }
+ ]
+}

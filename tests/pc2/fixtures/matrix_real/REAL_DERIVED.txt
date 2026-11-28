@@ -1,0 +1,8 @@
+REAL-DERIVED fixture (not synthetic). Source: runs/matrix_pilot/pc7d7o2h60 (Element / Matrix,
+JPEG item pc7d7o2h60, MP3 decoys pcdvu0qzcf, pcmaxhww7t), recorded on emulator-5554, 2026-11-25.
+- ref_window.jsonl: the trial's reference events between BOOTTIME 5318.6 s and 5319.8 s
+  (opens, renames, uprobes, Perfetto slices) with item bindings of uprobes/slices REMOVED
+  so the test recomputes them; open/rename items are the post-hoc content resolution.
+- item_kinds.json: media kind of each item's pulled file (magic bytes).
+- artifacts/: three real lines of fs_private.txt and the real pulled files (Element download,
+  Glide avatar, share-target shortcut icon).

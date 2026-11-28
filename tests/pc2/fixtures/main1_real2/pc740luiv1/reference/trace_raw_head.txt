@@ -1,0 +1,60 @@
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 556/556   #P:2
+#
+#                                          _-----=> irqs-off/BH-disabled
+#                                         / _----=> need-resched
+#                                        | / _---=> hardirq/softirq
+#                                        || / _--=> preempt-depth
+#                                        ||| / _-=> migrate-disable
+#                                        |||| /     delay
+#           TASK-PID       TGID    CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |           |       |   |||||     |         |
+    AsyncTask #1-1917    (   1256) [001] d....  1149.372072: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x280000
+    AsyncTask #1-1917    (   1256) [001] d....  1149.372095: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0" flags=0x280000
+             cat-10152   (  10152) [000] .....  1149.372185: sched_process_exec: filename=/system/bin/cat pid=10152 old_pid=10152
+             cat-10153   (  10153) [000] .....  1149.376270: sched_process_exec: filename=/system/bin/cat pid=10153 old_pid=10153
+    AsyncTask #1-1917    (   1256) [000] d....  1149.380716: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x20000
+              rm-10154   (  10154) [000] .....  1149.381136: sched_process_exec: filename=/system/bin/rm pid=10154 old_pid=10154
+    AsyncTask #1-1917    (   1256) [000] d....  1149.384606: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x20000
+    AsyncTask #1-1917    (   1256) [000] DNZff  1149.384754: bitmapfactory_dodecode: (0x7023547f78)
+    AsyncTask #1-1917    (   1256) [000] DNZff  1149.384865: sk_codec_make: (0x702376b1a8)
+    AsyncTask #1-1917    (   1256) [000] DNZff  1149.384973: sk_png_readheader: (0x702352a664)
+    AsyncTask #1-1917    (   1256) [000] d....  1149.386562: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x20000
+    AsyncTask #1-1917    (   1256) [000] DNZff  1149.386581: bitmapfactory_dodecode: (0x7023547f78)
+    AsyncTask #1-1917    (   1256) [000] DNZff  1149.386584: sk_codec_make: (0x702376b1a8)
+    AsyncTask #1-1917    (   1256) [000] DNZff  1149.386586: sk_png_readheader: (0x702352a664)
+    AsyncTask #1-1917    (   1256) [000] d....  1149.388606: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x280000
+    AsyncTask #1-1917    (   1256) [000] d....  1149.388921: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x280000
+    AsyncTask #1-1917    (   1256) [000] d....  1149.389134: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x280000
+    AsyncTask #1-1917    (   1256) [000] d....  1149.389148: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x280000
+    AsyncTask #1-1917    (   1256) [000] d....  1149.389174: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x280000
+    AsyncTask #1-1917    (   1256) [000] d....  1149.389181: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x280000
+            tail-10155   (  10155) [000] d....  1149.396730: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path=(fault) flags=0xa0001
+            tail-10155   (  10155) [000] .....  1149.396961: sched_process_exec: filename=/system/bin/sh pid=10155 old_pid=10155
+ ackgroundThread-1427    (   1256) [000] d....  1149.399491: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0x280000
+ ackgroundThread-1427    (   1256) [000] d....  1149.399528: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_fee09990.png" flags=0xa0000
+            tail-10155   (  10155) [001] .....  1149.399588: sched_process_exec: filename=/system/bin/tail pid=10155 old_pid=10155
+ netscheduler-qu-2320    (   1020) [000] d....  1149.403414: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/data/data/com.google.android.gms/databases/ns.db-journal" flags=0xa8042
+ netscheduler-qu-2320    (   1020) [000] d....  1149.407849: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/data/data/com.google.android.gms/databases" flags=0xa0000
+             cat-10157   (  10157) [000] .....  1149.417073: sched_process_exec: filename=/system/bin/sh pid=10157 old_pid=10157
+             cat-10157   (  10157) [001] .....  1149.424159: sched_process_exec: filename=/system/bin/cat pid=10157 old_pid=10157
+              rm-10161   (  10161) [001] .....  1149.452795: sched_process_exec: filename=/system/bin/sh pid=10161 old_pid=10161
+              rm-10161   (  10161) [001] .....  1149.454397: sched_process_exec: filename=/system/bin/rm pid=10161 old_pid=10161
+     lowpool[82]-9489    (   1020) [001] d....  1149.461021: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/data/data/com.google.android.gms/databases/ns.db-journal" flags=0xa8042
+     lowpool[82]-9489    (   1020) [001] d....  1149.462140: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/data/data/com.google.android.gms/databases" flags=0xa0000
+     lowpool[82]-9489    (   1020) [000] d....  1149.465509: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/data/data/com.google.android.gms/databases/ns.db-journal" flags=0xa8042
+     lowpool[82]-9489    (   1020) [001] d....  1149.466183: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/data/data/com.google.android.gms/databases" flags=0xa0000
+              sh-10164   (  10164) [000] d....  1149.470951: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path=(fault) flags=0xa0001
+              sh-10164   (  10164) [000] .....  1149.471190: sched_process_exec: filename=/system/bin/sh pid=10164 old_pid=10164
+        perfetto-10166   (  10166) [000] .....  1149.473535: sched_process_exec: filename=/system/bin/perfetto pid=10166 old_pid=10166
+          atrace-10168   (  10168) [001] .....  1149.606559: sched_process_exec: filename=/system/bin/atrace pid=10168 old_pid=10168
+     sync svc 26-10169   (   1399) [001] d....  1150.387137: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/sdcard/Pictures/media_e558a822.jpg" flags=0xa00c1
+        Thread-4-1566    (   1256) [000] d....  1150.387346: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_e558a822.jpg" flags=0x200c2
+ ackgroundThread-1427    (   1256) [001] d....  1150.388111: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_e558a822.jpg" flags=0x280000
+ ackgroundThread-1427    (   1256) [001] d....  1150.388193: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/storage/emulated/0/Pictures/media_e558a822.jpg" flags=0xa0000
+     sync svc 26-10169   (   1399) [001] d....  1150.388466: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path="/sdcard/Pictures" flags=0x280000
+            date-10170   (  10170) [001] d....  1150.407808: openat: (do_sys_openat2+0x0/0xf0) dfd=-100 path=(fault) flags=0xa0001
+            date-10170   (  10170) [001] .....  1150.408449: sched_process_exec: filename=/system/bin/sh pid=10170 old_pid=10170
+            date-10170   (  10170) [001] .....  1150.411016: sched_process_exec: filename=/system/bin/date pid=10170 old_pid=10170
+              am-10172   (  10172) [001] .....  1150.431111: sched_process_exec: filename=/system/bin/sh pid=10172 old_pid=10172

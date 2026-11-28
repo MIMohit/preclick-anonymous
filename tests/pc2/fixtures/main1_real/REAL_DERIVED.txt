@@ -1,0 +1,12 @@
+REAL-DATA-DERIVED REGRESSION FIXTURE (not synthetic, not a result set).
+
+Source: runs/main1_snapshot1 (frozen copy of main1, 2026-11-25), trials
+  pcs4yq611w  matrix gif_anim open  (Element avatars in the Glide cache; ringtone vorbis decoder)
+  pci4al6be3  matrix mp4_h264 pre   (7 decoys, 3 pushed after the reference stopped; stale
+                                     PickerSync logcat line about an earlier row)
+  pc9vh7h9ta  xmpp  ogg_opus open   (chat-history video thumbnail decoded at T_int, before a
+                                     decoy delivery)
+spec, anchors, ledger, noise.json, observations.jsonl, reference/meta.json and every pulled file
+referenced by an observation are verbatim; witness.json is reduced to summary/interaction keys;
+reference/ref_events.jsonl keeps only item-bound, stage-bearing RefEvents.
+Used by tests/pc2/test_main1_regression.py. Do not aggregate into reported results.

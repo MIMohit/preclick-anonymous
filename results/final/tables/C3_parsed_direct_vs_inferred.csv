@@ -1,0 +1,9 @@
+set,evidence,detected,tp,fp,time_miss,precision,recall_share,truth_units,fn_undetected
+held-out/fullfs,direct,0,0,0,0,--,0.00,1109,84
+held-out/fullfs,inferred,1042,1007,35,18,0.97,0.91,1109,84
+held-out/stock,direct,0,0,0,0,--,0.00,1109,148
+held-out/stock,inferred,976,943,33,18,0.97,0.85,1109,148
+all/fullfs,direct,0,0,0,0,--,0.00,1218,94
+all/fullfs,inferred,1141,1106,35,18,0.97,0.91,1218,94
+all/stock,direct,0,0,0,0,--,0.00,1218,167
+all/stock,inferred,1066,1033,33,18,0.97,0.85,1218,167

@@ -1,0 +1,2 @@
+{"since": "2026-11-25T13:45", "emulator": "-cores 2 -gpu host -no-window, nice 20, no CPU cap, no efficiency-core pinning",
+ "runner": "nice 10", "note": "trials before this policy (cpulimit/swiftshader, then E-core QoS) were moved to runs/main1_pre_qos and are re-run under this policy"}

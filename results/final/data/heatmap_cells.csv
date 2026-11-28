@@ -1,0 +1,61 @@
+row,fmt,n,majority_deepest,k_at_least,max_deepest,rate_DELIVERED,rate_INDEXED,rate_METADATA,rate_PARSED,rate_DECODER_INIT,rate_DECODED,rate_THUMBNAIL
+matrix,jpeg,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.0,0.25,0.0
+matrix,png,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.0,0.25,0.0
+matrix,webp,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.0,0.25,0.0
+matrix,heif,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.25,0.25,0.0
+matrix,gif_anim,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.0,0.25,0.0
+matrix,webp_anim,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.0,0.25,0.0
+matrix,mp4_h264,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+matrix,webm_vp9,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+matrix,mp3,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+matrix,ogg_opus,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp,jpeg,8,none,1,DECODED,0.125,0.0,0.0,0.125,0.0,0.125,0.0
+xmpp,png,8,none,1,DECODED,0.125,0.0,0.0,0.125,0.0,0.125,0.0
+xmpp,webp,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.0,0.25,0.0
+xmpp,heif,8,none,2,THUMBNAIL,0.25,0.0,0.0,0.25,0.25,0.25,0.25
+xmpp,gif_anim,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.0,0.25,0.0
+xmpp,webp_anim,8,none,2,DECODED,0.25,0.0,0.0,0.25,0.0,0.25,0.0
+xmpp,mp4_h264,8,none,2,THUMBNAIL,0.25,0.0,0.0,0.25,0.125,0.125,0.25
+xmpp,webm_vp9,8,none,2,THUMBNAIL,0.25,0.0,0.0,0.25,0.25,0.25,0.25
+xmpp,mp3,8,none,2,PARSED,0.25,0.0,0.25,0.25,0.0,0.0,0.0
+xmpp,ogg_opus,8,none,2,PARSED,0.25,0.0,0.125,0.25,0.0,0.0,0.0
+xmpp (auto-dl off),jpeg,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),png,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),webp,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),heif,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),gif_anim,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),webp_anim,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),mp4_h264,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),webm_vp9,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),mp3,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+xmpp (auto-dl off),ogg_opus,8,none,8,none,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+email,jpeg,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,png,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,webp,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,heif,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,gif_anim,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,webp_anim,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,mp4_h264,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,webm_vp9,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,mp3,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+email,ogg_opus,8,DELIVERED,4,DELIVERED,0.5,0.0,0.0,0.0,0.0,0.0,0.0
+drop,jpeg,3,DELIVERED,1,INDEXED,1.0,0.3333333333333333,0.0,0.0,0.0,0.0,0.0
+drop,png,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop,webp,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop,heif,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop,gif_anim,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop,webp_anim,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop,mp4_h264,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop,webm_vp9,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop,mp3,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop,ogg_opus,3,DELIVERED,3,DELIVERED,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+drop_scan,jpeg,3,DECODED,3,DECODED,1.0,1.0,1.0,1.0,0.0,1.0,0.0
+drop_scan,png,3,DECODED,3,DECODED,1.0,1.0,1.0,1.0,0.0,1.0,0.0
+drop_scan,webp,3,DECODED,3,DECODED,1.0,1.0,1.0,1.0,0.0,1.0,0.0
+drop_scan,heif,3,THUMBNAIL,3,THUMBNAIL,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+drop_scan,gif_anim,3,DECODED,3,DECODED,1.0,1.0,1.0,1.0,0.0,1.0,0.0
+drop_scan,webp_anim,3,DECODED,3,DECODED,1.0,1.0,1.0,1.0,0.0,1.0,0.0
+drop_scan,mp4_h264,3,PARSED,3,PARSED,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+drop_scan,webm_vp9,3,PARSED,3,PARSED,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+drop_scan,mp3,3,PARSED,3,PARSED,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+drop_scan,ogg_opus,3,PARSED,3,PARSED,1.0,1.0,1.0,1.0,0.0,0.0,0.0

@@ -1,0 +1,73 @@
+channel,profile,cls,t0,+10min,retract,+1h,restart,cache_clear,reboot,+24h
+email,fullfs,app_db_row,8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8
+email,fullfs,app_log_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,fullfs,app_private_copy,8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8
+email,fullfs,logcat_line,8/8,8/8,8/8,8/8,8/8,8/8,0/8,0/8
+email,fullfs,mediastore_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,fullfs,notification_record,2/8,2/8,2/8,2/8,0/8,0/8,0/8,0/8
+email,fullfs,shared_file,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,fullfs,thumbnail,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,fullfs,usagestats,8/8,8/8,8/8,8/8,8/8,8/8,8/8,0/8
+email,stock,app_db_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,stock,app_log_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,stock,app_private_copy,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,stock,logcat_line,8/8,8/8,8/8,8/8,8/8,8/8,0/8,0/8
+email,stock,mediastore_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,stock,notification_record,2/8,2/8,2/8,2/8,0/8,0/8,0/8,0/8
+email,stock,shared_file,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,stock,thumbnail,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+email,stock,usagestats,8/8,8/8,8/8,8/8,8/8,8/8,8/8,0/8
+matrix,fullfs,app_db_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,fullfs,app_log_line,8/8,8/8,8/8,8/8,8/8,0/8,0/8,0/8
+matrix,fullfs,app_private_copy,4/8,4/8,4/8,4/8,4/8,0/8,0/8,0/8
+matrix,fullfs,logcat_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,fullfs,mediastore_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,fullfs,notification_record,4/8,4/8,2/8,2/8,0/8,0/8,0/8,0/8
+matrix,fullfs,shared_file,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,fullfs,thumbnail,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,fullfs,usagestats,7/8,7/8,7/8,7/8,7/8,7/8,7/8,0/8
+matrix,stock,app_db_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,stock,app_log_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,stock,app_private_copy,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,stock,logcat_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,stock,mediastore_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,stock,notification_record,4/8,4/8,2/8,2/8,0/8,0/8,0/8,0/8
+matrix,stock,shared_file,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,stock,thumbnail,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+matrix,stock,usagestats,7/8,7/8,7/8,7/8,7/8,7/8,7/8,0/8
+xmpp,fullfs,app_db_row,8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8
+xmpp,fullfs,app_log_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,fullfs,app_private_copy,8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8
+xmpp,fullfs,logcat_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,fullfs,mediastore_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,fullfs,notification_record,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,fullfs,shared_file,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,fullfs,thumbnail,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,fullfs,usagestats,8/8,8/8,8/8,8/8,8/8,8/8,8/8,0/8
+xmpp,stock,app_db_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,stock,app_log_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,stock,app_private_copy,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,stock,logcat_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,stock,mediastore_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,stock,notification_record,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,stock,shared_file,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,stock,thumbnail,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp,stock,usagestats,8/8,8/8,8/8,8/8,8/8,8/8,8/8,0/8
+xmpp (autooff),fullfs,app_db_row,8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8
+xmpp (autooff),fullfs,app_log_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),fullfs,app_private_copy,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),fullfs,logcat_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),fullfs,mediastore_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),fullfs,notification_record,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),fullfs,shared_file,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),fullfs,thumbnail,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),fullfs,usagestats,7/8,7/8,7/8,7/8,7/8,7/8,7/8,0/8
+xmpp (autooff),stock,app_db_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),stock,app_log_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),stock,app_private_copy,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),stock,logcat_line,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),stock,mediastore_row,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),stock,notification_record,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),stock,shared_file,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),stock,thumbnail,0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8
+xmpp (autooff),stock,usagestats,7/8,7/8,7/8,7/8,7/8,7/8,7/8,0/8

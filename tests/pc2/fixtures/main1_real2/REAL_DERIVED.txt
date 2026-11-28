@@ -1,0 +1,29 @@
+REAL-DATA-DERIVED REGRESSION FIXTURE (not synthetic, not a result set).
+
+Source: runs/main1_snapshot1 (frozen copy of main1, 2026-11-25), second audit round
+(R1-R4, P1-P2, D1). Used by tests/pc2/test_main1_audit2.py. Do not aggregate into results.
+
+  pcs4yq611w_ref/  matrix gif_anim: RefEvents of Element (pid 12927) in a window around the Glide
+                   disk-cache writes, as resolve_items() leaves them (attribution/stage fields
+                   stripped, decode_then_write bindings removed), the pulled Glide cache files
+                   (reference/files/..., verbatim) and the trial original (.media/, verbatim).
+                   R1: two avatar writes were bound to the item by decode_then_write.
+  pc6icknhvw_ref/  xmpp mp4_h264: every RefEvent from the download to the notification sound,
+                   stripped the same way; item_kinds.json from the pulled files' magic bytes.
+                   R2: frame extraction + ringtone merged into one daemon burst.
+  pc740luiv1/      xmpp webp_anim: first 60 lines of reference/trace_raw.txt (verbatim),
+                   spec/anchors/ledger/noise/meta verbatim, the decoy's reparsed RefEvents.
+                   R3: decoy pcz1lugrzy pushed before the trace started.
+  pc6vu0sr7g/      matrix: notification.txt, collect_meta.json, anchors, spec verbatim;
+                   fs_private.txt reduced to cache/downloads lines; the pulled download (verbatim);
+                   ref_systemui.jsonl = reparsed SystemUI render RefEvents of the item. P1.
+  pc3bmt76um/      matrix: mediastore.json reduced to the 3 decoy rows + the 8 highest-generation
+                   other rows; fs_shared.txt reduced to those paths; pulled decoys, spec, anchors,
+                   ledger, noise, meta verbatim; reference/ref_events.jsonl = reparsed stage-bearing
+                   RefEvents of the decoys; witness reduced. P2 + D1.
+  pceue7iq8t/      matrix heif: notification.txt, collect_meta.json, anchors, spec verbatim; logcat
+                   reduced to CCodec/CCodecBuffers/MetadataRetriever/PickerSync lines; usagestats
+                   reduced to NOTIFICATION_INTERRUPTION lines; fs_private reduced to cache/downloads;
+                   the pulled HEIC (verbatim); ref_decode.jsonl = reparsed DECODER_INIT/DECODED
+                   RefEvents of the item. P1 follow-up: SystemUI render timed at the post time
+                   preceded the HEVC DECODER_INIT and the order check voided both.

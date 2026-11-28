@@ -1,0 +1,163 @@
+         1795593290.782618 media   448 12098 D CCodec  : allocate(c2.android.hevc.decoder)
+         1795593290.784259 media   448 12098 I CCodec  : setting up 'default' as default (vendor) store
+         1795593290.788580 media   448 12098 I CCodec  : Created component [c2.android.hevc.decoder]
+         1795593290.788860 media   448 12098 D CCodecConfig: read media type: video/hevc
+         1795593290.794744 media   448 12098 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+         1795593290.795319 media   448 12098 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+         1795593290.796013 media   448 12098 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+         1795593290.796126 media   448 12098 D CCodecConfig: c2 config diff is Dict {
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 coded.pl.level = 24584
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 coded.pl.profile = 24576
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 default.color.matrix = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 default.color.primaries = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 default.color.range = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 default.color.transfer = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 2097152
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   string input.media-type.value = "video/hevc"
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 output.delay.value = 8
+         1795593290.796126 media   448 12098 D CCodecConfig:   string output.media-type.value = "video/raw"
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.color.range = 2
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.max-size.height = 240
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.max-size.width = 320
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.pixel-format.value = 35
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::i32 raw.rotation.flip = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::i32 raw.rotation.value = 0
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.sar.height = 1
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.sar.width = 1
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.size.height = 240
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2::u32 raw.size.width = 320
+         1795593290.796126 media   448 12098 D CCodecConfig:   c2
+         1795593290.798537 media   448 12098 D CCodec  : [c2.android.hevc.decoder] buffers are bound to CCodec for this session
+         1795593290.799294 media   448 12098 D CCodecConfig: no c2 equivalents for track-id
+         1795593290.799313 media   448 12098 D CCodecConfig: no c2 equivalents for crop
+         1795593290.799326 media   448 12098 D CCodecConfig: no c2 equivalents for android._is-hdr
+         1795593290.799328 media   448 12098 D CCodecConfig: no c2 equivalents for color-standard
+         1795593290.799334 media   448 12098 D CCodecConfig: no c2 equivalents for color-format
+         1795593290.799336 media   448 12098 D CCodecConfig: no c2 equivalents for android._num-input-buffers
+         1795593290.799337 media   448 12098 D CCodecConfig: no c2 equivalents for android._num-output-buffers
+         1795593290.799339 media   448 12098 D CCodecConfig: no c2 equivalents for importance
+         1795593290.799340 media   448 12098 D CCodecConfig: no c2 equivalents for flags
+         1795593290.799734 media   448 12098 D CCodecConfig: c2 config diff is   c2::u32 coded.pl.level = 24580
+         1795593290.799734 media   448 12098 D CCodecConfig:   c2::u32 default.color.matrix = 3
+         1795593290.799734 media   448 12098 D CCodecConfig:   c2::u32 default.color.primaries = 1
+         1795593290.799734 media   448 12098 D CCodecConfig:   c2::u32 default.color.range = 1
+         1795593290.799734 media   448 12098 D CCodecConfig:   c2::u32 default.color.transfer = 2
+         1795593290.799734 media   448 12098 D CCodecConfig:   c2::u32 raw.size.height = 870
+         1795593290.799734 media   448 12098 D CCodecConfig:   c2::u32 raw.size.width = 870
+         1795593290.800056 media   448 12098 D CCodec  : client requested max input size 1135350, which is smaller than what component recommended (2097152); overriding with component recommendation.
+         1795593290.800058 media   448 12098 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+         1795593290.800060 media   448 12098 D CCodec  : encoding statistics level = 0
+         1795593290.800069 media   448 12098 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1795593290.800069 media   448 12098 D CCodec  :   int32_t height = 870
+         1795593290.800069 media   448 12098 D CCodec  :   int32_t level = 256
+         1795593290.800069 media   448 12098 D CCodec  :   int32_t max-input-size = 2097152
+         1795593290.800069 media   448 12098 D CCodec  :   string mime = "video/hevc"
+         1795593290.800069 media   448 12098 D CCodec  :   int32_t profile = 1
+         1795593290.800069 media   448 12098 D CCodec  :   int32_t width = 870
+         1795593290.800069 media   448 12098 D CCodec  :   Rect crop(0, 0, 869, 869)
+         1795593290.800069 media   448 12098 D CCodec  : }
+         1795593290.800079 media   448 12098 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t android._color-format = 2135033992
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t android._video-scaling = 1
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t rotation-degrees = 0
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t color-standard = 0
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t color-range = 2
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t color-transfer = 0
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t sar-height = 1
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t sar-width = 1
+         1795593290.800079 media   448 12098 D CCodec  :   Rect crop(0, 0, 869, 869)
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t width = 870
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t height = 870
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t max-height = 240
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t max-width = 320
+         1795593290.800079 media   448 12098 D CCodec  :   string mime = "video/raw"
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t android._dataspace = 268435456
+         1795593290.800079 media   448 12098 D CCodec  :   int32_t color-format = 2135033992
+         1795593290.800079 media   448 12098 D CCodec  : }
+         1795593290.800283 media   448 12098 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+         1795593290.800373 media   448 12098 D CCodecConfig: c2 config diff is   c2::u32 raw.color.matrix = 3
+         1795593290.800373 media   448 12098 D CCodecConfig:   c2::u32 raw.color.primaries = 1
+         1795593290.800373 media   448 12098 D CCodecConfig:   c2::u32 raw.color.transfer = 2
+         1795593290.800373 media   448 12098 D CCodecConfig:   c2::u32 raw.max-size.height = 870
+         1795593290.800373 media   448 12098 D CCodecConfig:   c2::u32 raw.max-size.width = 870
+         1795593290.815656 media   448 12098 D CCodecBufferChannel: [c2.android.hevc.decoder#598] Created input block pool with allocatorID 16 => poolID 38 - OK (0)
+         1795593290.815987 media   448 12098 D CCodecBufferChannel: [c2.android.hevc.decoder#598] Configured output block pool ids 1 => OK
+         1795593290.842645 media   448 12098 D CCodecConfig: c2 config diff is   c2::u32 output.delay.value = 0
+         1795593290.845518 media   448 12098 D CCodecConfig: c2 config diff is   c2::u32 raw.color.range = 1
+         1795593290.845518 media   448 12098 D CCodecConfig:   c2::u32 raw.crop.height = 870
+         1795593290.845518 media   448 12098 D CCodecConfig:   c2::u32 raw.crop.left = 0
+         1795593290.845518 media   448 12098 D CCodecConfig:   c2::u32 raw.crop.top = 0
+         1795593290.845518 media   448 12098 D CCodecConfig:   c2::u32 raw.crop.width = 870
+         1795593290.845709 media   448 12098 D CCodecBuffers: [c2.android.hevc.decoder#598:2D-BB-Output] popFromStashAndRegister: at 0us, output format changed to AMessage(what = 0x00000000) = {
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t android._color-format = 2135033992
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t android._video-scaling = 1
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t rotation-degrees = 0
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t color-standard = 86
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t color-range = 1
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t color-transfer = 2
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t sar-height = 1
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t sar-width = 1
+         1795593290.845709 media   448 12098 D CCodecBuffers:   Rect crop(0, 0, 869, 869)
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t width = 870
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t height = 870
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t max-height = 870
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t max-width = 870
+         1795593290.845709 media   448 12098 D CCodecBuffers:   string mime = "video/raw"
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t android._dataspace = 142737408
+         1795593290.845709 media   448 12098 D CCodecBuffers:   int32_t color-format = 2135033992
+         1795593290.845709 media   448 12098 D CCodecBuffers: }
+         1795593290.846129 media   448 12098 D CCodecBuffers: [c2.android.hevc.decoder#598:2D-BB-Output] updating image-data
+         1795593290.846144 media   448 12098 D CCodecBuffers: [c2.android.hevc.decoder#598:2D-BB-Output] updating stride = 896, width: 870, height: 870
+         1795593290.846145 media   448 12098 D CCodecBuffers: [c2.android.hevc.decoder#598:2D-BB-Output] updating vstride = 1087
+         1795593290.856769 media   448 12097 D CCodecBufferChannel: [c2.android.hevc.decoder#598] MediaCodec discarded an unknown buffer
+         1795593290.856797 media   448 12097 D CCodecBufferChannel: [c2.android.hevc.decoder#598] MediaCodec discarded an unknown buffer
+         1795593291.088244 media   448 12105 D CCodec  : allocate(c2.android.vorbis.decoder)
+         1795593291.088952 media   448 12105 I CCodec  : setting up 'default' as default (vendor) store
+         1795593291.090576 media   448 12105 I CCodec  : Created component [c2.android.vorbis.decoder]
+         1795593291.090628 media   448 12105 D CCodecConfig: read media type: audio/vorbis
+         1795593291.091951 media   448 12105 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+         1795593291.091980 media   448 12105 D CCodecConfig: c2 config diff is Dict {
+         1795593291.091980 media   448 12105 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+         1795593291.091980 media   448 12105 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 32768
+         1795593291.091980 media   448 12105 D CCodecConfig:   c2::u32 input.delay.value = 0
+         1795593291.091980 media   448 12105 D CCodecConfig:   string input.media-type.value = "audio/vorbis"
+         1795593291.091980 media   448 12105 D CCodecConfig:   c2::u32 output.large-frame.max-size = 0
+         1795593291.091980 media   448 12105 D CCodecConfig:   c2::u32 output.large-frame.threshold-size = 0
+         1795593291.091980 media   448 12105 D CCodecConfig:   string output.media-type.value = "audio/raw"
+         1795593291.091980 media   448 12105 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+         1795593291.091980 media   448 12105 D CCodecConfig:   c2::u32 raw.sample-rate.value = 48000
+         1795593291.091980 media   448 12105 D CCodecConfig: }
+         1795593291.093132 media   448 12105 D CCodec  : [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+         1795593291.093152 media   448 12105 D CCodecConfig: no c2 equivalents for durationUs
+         1795593291.093154 media   448 12105 D CCodecConfig: no c2 equivalents for csd-1
+         1795593291.093157 media   448 12105 D CCodecConfig: no c2 equivalents for flags
+         1795593291.093264 media   448 12105 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 70000
+         1795593291.093541 media   448 12105 D CCodec  : encoding statistics level = 0
+         1795593291.093545 media   448 12105 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+         1795593291.093545 media   448 12105 D CCodec  :   int32_t bitrate = 70000
+         1795593291.093545 media   448 12105 D CCodec  :   int32_t channel-count = 1
+         1795593291.093545 media   448 12105 D CCodec  :   int32_t max-input-size = 32768
+         1795593291.093545 media   448 12105 D CCodec  :   string mime = "audio/vorbis"
+         1795593291.093545 media   448 12105 D CCodec  :   int32_t sample-rate = 48000
+         1795593291.093545 media   448 12105 D CCodec  : }
+         1795593291.093548 media   448 12105 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+         1795593291.093548 media   448 12105 D CCodec  :   int32_t buffer-batch-max-output-size = 0
+         1795593291.093548 media   448 12105 D CCodec  :   int32_t buffer-batch-threshold-output-size = 0
+         1795593291.093548 media   448 12105 D CCodec  :   int32_t channel-count = 1
+         1795593291.093548 media   448 12105 D CCodec  :   string mime = "audio/raw"
+         1795593291.093548 media   448 12105 D CCodec  :   int32_t sample-rate = 48000
+         1795593291.093548 media   448 12105 D CCodec  :   int32_t channel-mask = 1
+         1795593291.093548 media   448 12105 D CCodec  :   int32_t android._config-pcm-encoding = 2
+         1795593291.093548 media   448 12105 D CCodec  : }
+         1795593291.093562 media   448 12105 I CCodecConfig: query failed after returning 8 values (BAD_INDEX)
+         1795593291.094871 media   448 12105 D CCodecBufferChannel: [c2.android.vorbis.decoder#607] Created input block pool with allocatorID 16 => poolID 39 - OK (0)
+         1795593291.095220 media   448 12105 I CCodecBufferChannel: [c2.android.vorbis.decoder#607] Created output block pool with allocatorID 16 => poolID 54 - OK
+         1795593291.095246 media   448 12105 D CCodecBufferChannel: [c2.android.vorbis.decoder#607] Configured output block pool ids 54 => OK
